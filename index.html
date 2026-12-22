@@ -86,80 +86,101 @@
         </button>
       </header>
 
-      <!-- Hero Banner + 3-Card Showcase -->
-      <section class="px-4 sm:px-8 lg:px-12 pt-5 pb-8 sm:pb-12">
-        <!-- Long Horizontal Banner with Spring Animation & New Year Ribbon -->
-        <div class="animate-hero-spring relative bg-obsidian text-snow rounded-2xl px-4 py-6 sm:p-10 lg:p-14 flex flex-col lg:flex-row items-center lg:items-end justify-between gap-4 sm:gap-6 overflow-hidden text-center lg:text-left">
-          <svg class="animate-ribbon-spring pointer-events-none hidden sm:block absolute top-0 right-6 w-28 h-28 sm:w-32 sm:h-32 text-festive/95 drop-shadow-lg" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+      <!-- Hero Banner with Athlete Background + 3-Card Directions Panel -->
+      <section class="px-3 sm:px-8 lg:px-12 pt-4 pb-6 sm:pb-12">
+        <!-- Hero Banner with Custom Athlete + Santa Hat Background -->
+        <div class="animate-hero-spring relative bg-[#0B0C10] text-snow rounded-2xl overflow-hidden min-h-[400px] sm:min-h-[480px] flex items-center">
+          <!-- Background Image (aligned right so athlete + Santa hat stay visible) -->
+          <img src="hero-bg.jpg" alt="" aria-hidden="true" class="pointer-events-none select-none absolute inset-0 w-full h-full object-cover object-[78%_20%] sm:object-right">
+          <!-- Left Readability Gradient -->
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0B0C10] via-[#0B0C10]/85 to-transparent sm:via-[#0B0C10]/65"></div>
+
+          <!-- Festive -25% Ribbon -->
+          <svg class="animate-ribbon-spring pointer-events-none absolute top-0 right-4 sm:right-8 w-20 h-20 sm:w-28 sm:h-28 text-festive/95 drop-shadow-lg z-10" viewBox="0 0 100 100" fill="none" aria-hidden="true">
             <path d="M12 0h76v82L50 64 12 82V0z" fill="currentColor"/>
             <path d="M18 0h64v72L50 56 18 72V0z" stroke="#F5C451" stroke-width="2" fill="none"/>
-            <text x="50" y="38" text-anchor="middle" fill="#FFFFFF" font-family="Unbounded, sans-serif" font-size="14" font-weight="800" letter-spacing="0.5">-25%</text>
+            <text x="50" y="34" text-anchor="middle" fill="#FFFFFF" font-family="Unbounded, sans-serif" font-size="14" font-weight="800">-25%</text>
+            <text x="50" y="49" text-anchor="middle" fill="#FDE68A" font-family="Inter, sans-serif" font-size="8.5" font-weight="600">до 31.12</text>
           </svg>
 
-          <!-- Subtle Snowflake Accents -->
-          <svg class="pointer-events-none absolute bottom-4 right-6 w-20 h-20 text-white/[0.04]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
-            <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"/>
-          </svg>
-
-          <div class="max-w-3xl">
-            <h1 class="font-display text-[22px] sm:text-5xl lg:text-6xl font-extrabold leading-[1.12] tracking-tight">
-              НОВИЙ РІК.<br>НОВА СИЛА.
+          <!-- Left Content Column -->
+          <div class="relative z-10 p-5 sm:p-10 lg:p-14 max-w-[250px] sm:max-w-xl space-y-4 sm:space-y-5">
+            <h1 class="font-display text-2xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.08] tracking-tight">
+              <span class="block text-white">НОВИЙ РІК.</span>
+              <span class="block text-festive">НОВА СИЛА.</span>
             </h1>
-          </div>
-          <div class="max-w-[280px] sm:max-w-md lg:pr-28 flex flex-col items-center lg:items-start gap-4 z-10">
-            <p class="text-xs sm:text-base text-snow/75 leading-relaxed">
-              Тренажерний зал, бокс, групові заняття та сауна без черг. Пропозиція до 31 грудня.
+            <p class="text-xs sm:text-base text-snow/80 leading-relaxed max-w-sm">
+              Тренажерний зал, групові заняття, бокс і сауна без черг.
             </p>
-            <div class="flex flex-wrap justify-center lg:justify-start gap-3">
-              <button type="button" data-open-modal="Новорічна знижка -25%" class="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 min-h-[44px] bg-festive text-white font-semibold text-xs sm:text-sm whitespace-nowrap rounded-xl hover:bg-festiveHover transition-colors duration-200 ease-out shadow-lg">
-                <span>Забронювати зі знижкою</span>
-                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/>
+            <div class="pt-1">
+              <button type="button" data-open-modal="Новорічна знижка -25%" class="group inline-flex items-center gap-2.5 sm:gap-3 px-5 sm:px-7 py-3 sm:py-3.5 min-h-[44px] bg-festive text-white font-semibold text-xs sm:text-sm whitespace-nowrap rounded-full hover:bg-festiveHover transition-all duration-200 ease-out shadow-xl">
+                <span>Забронювати тренування</span>
+                <svg class="w-4 h-4 shrink-0 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200 ease-out" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10"/>
                 </svg>
               </button>
             </div>
           </div>
         </div>
 
-        <!-- 3-Column Visual Zones (3-col grid on both mobile & desktop, no swipe) -->
-        <div class="relative mt-3 sm:mt-6">
+        <!-- Dark Directions Panel with 3 Cards (matching reference) -->
+        <div class="mt-3 sm:mt-5 bg-obsidian text-snow rounded-2xl p-3.5 sm:p-5 border border-black/10">
+          <div class="flex items-center justify-between mb-3 sm:mb-4 px-1">
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-festive" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2L12 2z"/>
+              </svg>
+              <span class="font-display text-sm sm:text-base font-bold">Напрямки</span>
+            </div>
+            <a href="#programs" class="text-xs sm:text-sm text-snow/75 hover:text-white inline-flex items-center gap-1 transition-colors">
+              <span>Всі напрямки</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
           <div id="hero-zones" class="grid grid-cols-3 gap-2 sm:gap-3 md:gap-4">
             <!-- Zone 1 -->
-            <a href="#programs" class="zone-card aspect-[4/5] md:aspect-[5/4] group relative rounded-2xl overflow-hidden bg-charcoal block">
-              <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=80" alt="Тренажерний зал з гантелями та штангами" class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-300 ease-out">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/20"></div>
-              <div class="zone-badge absolute top-2 left-2 md:top-3.5 md:left-3.5 px-1.5 py-0.5 md:px-2.5 md:py-1 rounded bg-obsidian/80 backdrop-blur-sm border border-white/15 text-[8px] sm:text-[10px] md:text-[11px] font-semibold text-gold">
-                Силова
-              </div>
-              <div class="zone-copy absolute bottom-2 left-2 right-2 md:bottom-4 md:left-4 md:right-4 text-snow">
-                <h2 class="font-display text-[10px] sm:text-sm md:text-lg font-bold leading-tight">Силовий зал</h2>
-                <p class="hidden md:block mt-1 text-xs text-snow/80 leading-snug">Вільні ваги, штанги, гантелі та тренажери</p>
+            <a href="#programs" class="zone-card aspect-[4/5] md:aspect-[5/4] group relative rounded-xl md:rounded-2xl overflow-hidden bg-charcoal block border border-white/10">
+              <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=80" alt="Тренажерний зал з гантелями та штангами" class="w-full h-full object-cover opacity-75 group-hover:scale-105 transition-transform duration-300 ease-out">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/35 to-transparent"></div>
+              <div class="zone-copy absolute bottom-2.5 left-2.5 right-2.5 md:bottom-4 md:left-4 md:right-4 text-snow">
+                <svg class="w-4 h-4 md:w-5 md:h-5 text-snow/90 mb-1" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/>
+                </svg>
+                <div class="flex items-end justify-between gap-1">
+                  <h2 class="font-display text-[10px] sm:text-sm md:text-base font-bold leading-tight">Силовий зал</h2>
+                  <span class="hidden sm:inline-flex w-6 h-6 rounded-full border border-white/25 items-center justify-center text-[11px] shrink-0 group-hover:bg-festive group-hover:border-festive transition-colors">→</span>
+                </div>
               </div>
             </a>
 
             <!-- Zone 2 -->
-            <a href="#programs" class="zone-card aspect-[4/5] md:aspect-[5/4] group relative rounded-2xl overflow-hidden bg-charcoal block">
-              <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80" alt="Групові та інтенсивні тренування" class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-300 ease-out">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/20"></div>
-              <div class="zone-badge absolute top-2 left-2 md:top-3.5 md:left-3.5 px-1.5 py-0.5 md:px-2.5 md:py-1 rounded bg-obsidian/80 backdrop-blur-sm border border-white/15 text-[8px] sm:text-[10px] md:text-[11px] font-semibold text-gold">
-                Тренер
-              </div>
-              <div class="zone-copy absolute bottom-2 left-2 right-2 md:bottom-4 md:left-4 md:right-4 text-snow">
-                <h2 class="font-display text-[11px] sm:text-sm md:text-lg font-bold leading-tight">Групові та бокс</h2>
-                <p class="hidden md:block mt-1 text-xs text-snow/80 leading-snug">Ринг, функціональні тренування й бігова зона</p>
+            <a href="#programs" class="zone-card aspect-[4/5] md:aspect-[5/4] group relative rounded-xl md:rounded-2xl overflow-hidden bg-charcoal block border border-white/10">
+              <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80" alt="Групові та інтенсивні тренування" class="w-full h-full object-cover opacity-75 group-hover:scale-105 transition-transform duration-300 ease-out">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/35 to-transparent"></div>
+              <div class="zone-copy absolute bottom-2.5 left-2.5 right-2.5 md:bottom-4 md:left-4 md:right-4 text-snow">
+                <svg class="w-4 h-4 md:w-5 md:h-5 text-festive mb-1" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 2L3 14h8l-1 8 10-12h-8l1-8z"/>
+                </svg>
+                <div class="flex items-end justify-between gap-1">
+                  <h2 class="font-display text-[10px] sm:text-sm md:text-base font-bold leading-tight">Групові та бокс</h2>
+                  <span class="hidden sm:inline-flex w-6 h-6 rounded-full border border-white/25 items-center justify-center text-[11px] shrink-0 group-hover:bg-festive group-hover:border-festive transition-colors">→</span>
+                </div>
               </div>
             </a>
 
             <!-- Zone 3 -->
-            <a href="#steps" data-select-zone="spa" class="zone-card aspect-[4/5] md:aspect-[5/4] group relative rounded-2xl overflow-hidden bg-charcoal block">
-              <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=900&q=80" alt="Зона сауни та відновлення" class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-300 ease-out">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/20"></div>
-              <div class="zone-badge absolute top-2 left-2 md:top-3.5 md:left-3.5 px-1.5 py-0.5 md:px-2.5 md:py-1 rounded bg-obsidian/80 backdrop-blur-sm border border-white/15 text-[8px] sm:text-[10px] md:text-[11px] font-semibold text-gold">
-                Релакс
-              </div>
-              <div class="zone-copy absolute bottom-2 left-2 right-2 md:bottom-4 md:left-4 md:right-4 text-snow">
-                <h2 class="font-display text-[11px] sm:text-sm md:text-lg font-bold leading-tight">Сауна та SPA</h2>
-                <p class="hidden md:block mt-1 text-xs text-snow/80 leading-snug">Фінська парна, хамам і спортивний масаж</p>
+            <a href="#steps" data-select-zone="spa" class="zone-card aspect-[4/5] md:aspect-[5/4] group relative rounded-xl md:rounded-2xl overflow-hidden bg-charcoal block border border-white/10">
+              <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=900&q=80" alt="Зона сауни та відновлення" class="w-full h-full object-cover opacity-75 group-hover:scale-105 transition-transform duration-300 ease-out">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/35 to-transparent"></div>
+              <div class="zone-copy absolute bottom-2.5 left-2.5 right-2.5 md:bottom-4 md:left-4 md:right-4 text-snow">
+                <svg class="w-4 h-4 md:w-5 md:h-5 text-festive mb-1" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c2 2.5 2 5 0 7.5M8 5c1.5 2 1.5 4 0 6M16 5c1.5 2 1.5 4 0 6M4 17c2.5-1.5 5.5-1.5 8 0s5.5 1.5 8 0"/>
+                </svg>
+                <div class="flex items-end justify-between gap-1">
+                  <h2 class="font-display text-[10px] sm:text-sm md:text-base font-bold leading-tight">Сауна та SPA</h2>
+                  <span class="hidden sm:inline-flex w-6 h-6 rounded-full border border-white/25 items-center justify-center text-[11px] shrink-0 group-hover:bg-festive group-hover:border-festive transition-colors">→</span>
+                </div>
               </div>
             </a>
           </div>
