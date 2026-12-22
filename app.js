@@ -255,6 +255,12 @@ document.addEventListener('DOMContentLoaded', () => {
     spaContent?.classList.toggle('hidden', zone !== 'spa');
 
     // Keep all accordion items collapsed by default when switching zones
+    const activeContainer = zone === 'spa' ? spaContent : gymContent;
+    if (activeContainer) {
+      activeContainer.classList.remove('animate-slide-in');
+      void activeContainer.offsetWidth;
+      activeContainer.classList.add('animate-slide-in');
+    }
     activeContainer?.querySelectorAll('.faq-btn').forEach((b) => {
       b.setAttribute('aria-expanded', 'false');
       b.nextElementSibling?.classList.add('hidden');
