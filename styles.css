@@ -12,8 +12,8 @@
 /* Hanging liquid-drop logo notch fillets */
 .logo-notch {
   position: relative;
-  border-bottom-left-radius: 20px;
-  border-bottom-right-radius: 20px;
+  border-bottom-left-radius: 14px;
+  border-bottom-right-radius: 14px;
 }
 
 .logo-notch::before,
@@ -21,19 +21,19 @@
   content: "";
   position: absolute;
   top: 0;
-  width: 22px;
-  height: 20px;
+  width: 18px;
+  height: 16px;
   pointer-events: none;
 }
 
 .logo-notch::before {
-  left: -20px;
-  background: radial-gradient(circle at 0 100%, transparent 19.5px, #DC2626 20px);
+  left: -16px;
+  background: radial-gradient(circle at 0 100%, transparent 15.5px, #DC2626 16px);
 }
 
 .logo-notch::after {
-  right: -20px;
-  background: radial-gradient(circle at 100% 100%, transparent 19.5px, #DC2626 20px);
+  right: -16px;
+  background: radial-gradient(circle at 100% 100%, transparent 15.5px, #DC2626 16px);
 }
 
 /* Scroll-reveal animations (spring ease-out) */
