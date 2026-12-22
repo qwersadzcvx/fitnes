@@ -43,12 +43,45 @@
 </head>
 <body class="bg-obsidian text-snow font-sans antialiased selection:bg-festive selection:text-white overflow-x-hidden">
 
+  <!-- STICKY SCROLL-FOLLOWING NAVBAR (appears smoothly when scrolling past Hero header) -->
+  <div id="sticky-nav" class="fixed top-0 inset-x-0 z-40 -translate-y-full opacity-0 pointer-events-none transition-all duration-200 ease-out bg-snow/95 backdrop-blur-md text-obsidian border-b border-black/10 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-14 sm:h-16 flex items-center justify-between">
+      <button type="button" data-open-mobile-menu aria-label="Відкрити меню" class="lg:hidden w-10 h-10 -ml-1 flex items-center justify-center rounded-lg hover:bg-black/5">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/>
+        </svg>
+      </button>
+
+      <nav class="hidden lg:flex items-center gap-2 text-sm font-bold tracking-tight" aria-label="Липка навігація">
+        <a href="#programs" class="px-3 py-1.5 rounded-lg hover:bg-black/5 hover:text-festive transition-colors">Напрямки</a>
+        <a href="#memberships" class="px-3 py-1.5 rounded-lg hover:bg-black/5 hover:text-festive transition-colors">Абонементи</a>
+        <a href="#reviews" class="px-3 py-1.5 rounded-lg hover:bg-black/5 hover:text-festive transition-colors">Відгуки</a>
+      </nav>
+
+      <a href="#top" data-scroll-top class="px-4 py-1.5 bg-festive text-white rounded-xl font-display font-bold tracking-wider text-xs sm:text-sm hover:bg-festiveHover transition-colors">
+        KINETIC
+      </a>
+
+      <div class="hidden lg:flex items-center gap-2 text-sm font-bold tracking-tight">
+        <a href="#steps" class="px-3 py-1.5 rounded-lg hover:bg-black/5 hover:text-festive transition-colors">Як почати</a>
+        <a href="#contacts" class="px-3 py-1.5 rounded-lg hover:bg-black/5 hover:text-festive transition-colors">Контакти</a>
+        <button type="button" data-open-modal="Пробне тренування" class="ml-2 px-4 py-2 bg-obsidian text-snow rounded-xl font-bold hover:bg-festive transition-colors">
+          Пробний візит
+        </button>
+      </div>
+
+      <button type="button" data-open-modal="Пробне тренування" class="lg:hidden px-2.5 py-1 min-h-[32px] bg-obsidian text-snow text-[10px] font-semibold rounded-md">
+        Пробне
+      </button>
+    </div>
+  </div>
+
   <!-- TOP SHELL + HERO WITH FESTIVE BORDER & HANGING LOGO NOTCH (Fits 100dvh on any laptop/desktop) -->
-  <div class="p-1.5 sm:p-2 bg-obsidian">
+  <div id="top" class="p-1.5 sm:p-2 bg-obsidian">
     <div class="relative bg-snow text-obsidian rounded-2xl sm:rounded-3xl border-[5px] sm:border-[6px] border-festive overflow-hidden shadow-2xl lg:h-[calc(100dvh-1rem)] lg:flex lg:flex-col">
       
       <!-- Hanging KINETIC Logo Notch (liquid-drop fillets flush with top border) -->
-      <a href="#" class="logo-notch !absolute top-0 left-1/2 -translate-x-1/2 z-20 flex items-center px-4 sm:px-9 py-2 sm:py-3 bg-festive text-white font-display font-bold tracking-wider text-xs sm:text-base">
+      <a href="#top" data-scroll-top class="logo-notch !absolute top-0 left-1/2 -translate-x-1/2 z-20 flex items-center px-4 sm:px-9 py-2 sm:py-3 bg-festive text-white font-display font-bold tracking-wider text-xs sm:text-base">
         <span>KINETIC</span>
       </a>
 
@@ -730,9 +763,9 @@
         <!-- Brand & Socials -->
         <div class="md:col-span-5 flex flex-col items-center text-center md:items-start md:text-left justify-between gap-6">
           <div class="flex flex-col items-center md:items-start">
-            <div class="inline-flex items-center px-4 py-2 bg-obsidian text-snow rounded-xl font-display font-extrabold text-sm tracking-wider">
+            <a href="#top" data-scroll-top class="inline-flex items-center px-4 py-2 bg-obsidian text-snow rounded-xl font-display font-extrabold text-sm tracking-wider hover:scale-105 transition-transform">
               <span>KINETIC</span>
-            </div>
+            </a>
             <p class="mt-4 font-display text-sm sm:text-base font-bold tracking-wide uppercase">
               СИЛА. ТЕМП. РЕЗУЛЬТАТ.
             </p>
@@ -922,6 +955,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=10"></script>
+  <script src="app.js?v=11"></script>
 </body>
 </html>

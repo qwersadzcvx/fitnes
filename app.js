@@ -46,10 +46,35 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   openMenuBtn?.addEventListener('click', openDrawer);
+  document.querySelectorAll('[data-open-mobile-menu]').forEach((btn) => {
+    btn.addEventListener('click', openDrawer);
+  });
   closeMenuBtn?.addEventListener('click', closeDrawer);
   mobileBackdrop?.addEventListener('click', closeDrawer);
   document.querySelectorAll('.mobile-link').forEach((el) => {
     el.addEventListener('click', closeDrawer);
+  });
+
+  // 1.5 Sticky Scroll-Following Navbar & Logo Scroll-to-Top
+  const stickyNav = document.getElementById('sticky-nav');
+  const toggleStickyNav = () => {
+    if (!stickyNav) return;
+    const show = window.scrollY > 90;
+    stickyNav.classList.toggle('-translate-y-full', !show);
+    stickyNav.classList.toggle('opacity-0', !show);
+    stickyNav.classList.toggle('pointer-events-none', !show);
+  };
+  window.addEventListener('scroll', toggleStickyNav, { passive: true });
+  toggleStickyNav();
+
+  document.querySelectorAll('[data-scroll-top]').forEach((logo) => {
+    logo.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (window.location.hash) {
+        history.replaceState(null, '', window.location.pathname + window.location.search);
+      }
+    });
   });
 
   // 2. Membership Billing Toggle (Optimistic Instant Price Switch)
