@@ -233,6 +233,16 @@ button:active {
   }
 }
 
+/* Hide scrollbar on horizontal swipe tracks */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
 /* Smooth focus rings for keyboard navigation */
 button:focus-visible,
 a:focus-visible,

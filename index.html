@@ -248,10 +248,10 @@
 
     <!-- Membership Cards Wrapper -->
     <div class="mt-8 sm:mt-12 px-4 sm:px-8 max-w-7xl mx-auto">
-      <!-- 4 Membership Cards -->
-      <div id="plans-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch pt-4">
+      <!-- 4 Membership Cards (Horizontal swipe on mobile, 4-col grid on desktop) -->
+      <div id="plans-grid" class="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 pt-8 -mx-4 px-4 lg:mx-0 lg:px-0 lg:pb-0 lg:grid lg:grid-cols-4 lg:gap-5 lg:overflow-visible items-stretch no-scrollbar">
         <!-- Plan 1 -->
-        <article class="plan-card cursor-pointer rounded-2xl border-2 border-black/10 bg-white p-5 flex flex-col justify-between transition-all duration-200 ease-out" data-index="0" data-plan="DAYLIGHT">
+        <article class="plan-card shrink-0 w-[84vw] sm:w-[60vw] lg:w-auto snap-center cursor-pointer rounded-2xl border-2 border-black/10 bg-white p-5 flex flex-col justify-between transition-all duration-200 ease-out" data-index="0" data-plan="DAYLIGHT">
           <div>
             <div class="relative rounded-xl overflow-hidden aspect-[4/3] mb-4 bg-snowDark">
               <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=700&q=80" loading="lazy" alt="Ранкові тренування" class="w-full h-full object-cover">
@@ -276,15 +276,8 @@
           </button>
         </article>
 
-        <!-- Plan 2 (Featured New Year Discount Card with lowered Santa Hat) -->
-        <div class="relative flex flex-col lg:-translate-y-2">
-          <article class="plan-card is-active relative z-10 flex-1 cursor-pointer rounded-2xl border-2 border-festive bg-obsidian text-snow p-5 flex flex-col justify-between shadow-2xl transition-all duration-200 ease-out" data-index="1" data-plan="PRO UNLIMITED">
-            <!-- Контактна тінь під шапкою -->
-            <div class="pointer-events-none absolute inset-0 rounded-2xl overflow-hidden">
-              <div class="absolute -top-4 -right-12 w-40 h-28 rounded-full bg-black/75 blur-md rotate-[34deg]"></div>
-            </div>
-
-            <div class="relative z-10">
+        <!-- Plan 2 (Featured New Year Discount Card) -->
+        <article class="plan-card is-active shrink-0 w-[84vw] sm:w-[60vw] lg:w-auto snap-center relative cursor-pointer rounded-2xl border-2 border-festive bg-obsidian text-snow p-5 flex flex-col justify-between shadow-2xl lg:-translate-y-2 transition-all duration-200 ease-out" data-index="1" data-plan="PRO UNLIMITED">
               <div class="relative rounded-xl overflow-hidden aspect-[4/3] mb-4 bg-charcoal">
                 <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=700&q=80" loading="lazy" alt="Безлімітний абонемент" class="w-full h-full object-cover">
               </div>
@@ -307,14 +300,10 @@
           <button type="button" data-open-modal="PRO UNLIMITED" data-modal-type="plan" class="mt-6 w-full py-3.5 min-h-[44px] rounded-xl bg-festive text-white font-semibold text-sm hover:bg-festiveHover transition-colors duration-200 ease-out shadow-lg">
             Забронювати
           </button>
-          </article>
-
-          <!-- Опущена новорічна шапка поверх кута картки -->
-          <img src="hat-front.png" alt="" aria-hidden="true" class="pointer-events-none select-none absolute -top-7 -right-6 sm:-top-10 sm:-right-16 w-28 sm:w-44 h-auto z-20 rotate-[34deg] drop-shadow-[0_6px_12px_rgba(0,0,0,0.45)]">
-        </div>
+        </article>
 
         <!-- Plan 3 -->
-        <article class="plan-card cursor-pointer rounded-2xl border-2 border-black/10 bg-white p-5 flex flex-col justify-between transition-all duration-200 ease-out" data-index="2" data-plan="COACH +">
+        <article class="plan-card shrink-0 w-[84vw] sm:w-[60vw] lg:w-auto snap-center cursor-pointer rounded-2xl border-2 border-black/10 bg-white p-5 flex flex-col justify-between transition-all duration-200 ease-out" data-index="2" data-plan="COACH +">
           <div>
             <div class="relative rounded-xl overflow-hidden aspect-[4/3] mb-4 bg-snowDark">
               <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=700&q=80" loading="lazy" alt="Персональний коучинг" class="w-full h-full object-cover">
@@ -340,7 +329,7 @@
         </article>
 
         <!-- Plan 4 -->
-        <article class="plan-card cursor-pointer rounded-2xl border-2 border-black/10 bg-white p-5 flex flex-col justify-between transition-all duration-200 ease-out" data-index="3" data-plan="WEEKEND">
+        <article class="plan-card shrink-0 w-[84vw] sm:w-[60vw] lg:w-auto snap-center cursor-pointer rounded-2xl border-2 border-black/10 bg-white p-5 flex flex-col justify-between transition-all duration-200 ease-out" data-index="3" data-plan="WEEKEND">
           <div>
             <div class="relative rounded-xl overflow-hidden aspect-[4/3] mb-4 bg-snowDark">
               <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80" loading="lazy" alt="Тренування вихідного дня" class="w-full h-full object-cover">
@@ -379,10 +368,10 @@
       </p>
     </div>
 
-    <!-- Programs Grid -->
-    <div id="programs-track" class="mt-8 sm:mt-12 grid grid-cols-1 lg:grid-cols-2 gap-5">
+    <!-- Programs Grid (Horizontal swipe on mobile, 2-col grid on desktop) -->
+    <div id="programs-track" class="mt-8 sm:mt-12 flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 -mx-4 px-4 lg:mx-0 lg:px-0 lg:pb-0 lg:grid lg:grid-cols-2 lg:gap-5 lg:overflow-visible no-scrollbar">
       <!-- Split Card 1 -->
-      <article class="program-slide rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
+      <article class="program-slide shrink-0 w-[86vw] sm:w-[70vw] lg:w-auto snap-center rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
         <div class="sm:col-span-5 relative h-52 sm:h-full overflow-hidden diagonal-clip bg-snow">
           <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Силовий та функціональний тренінг" class="w-full h-full object-cover sm:absolute sm:inset-0">
         </div>
@@ -403,7 +392,7 @@
       </article>
 
       <!-- Split Card 2 -->
-      <article class="program-slide rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
+      <article class="program-slide shrink-0 w-[86vw] sm:w-[70vw] lg:w-auto snap-center rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
         <div class="sm:col-span-5 relative h-52 sm:h-full overflow-hidden diagonal-clip bg-snow">
           <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Бокс та інтервальні тренування" class="w-full h-full object-cover sm:absolute sm:inset-0">
         </div>
@@ -424,7 +413,7 @@
       </article>
 
       <!-- Split Card 3 -->
-      <article class="program-slide rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
+      <article class="program-slide shrink-0 w-[86vw] sm:w-[70vw] lg:w-auto snap-center rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
         <div class="sm:col-span-5 relative h-52 sm:h-full overflow-hidden diagonal-clip bg-snow">
           <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Мобільність і пілатес" class="w-full h-full object-cover sm:absolute sm:inset-0">
         </div>
@@ -445,7 +434,7 @@
       </article>
 
       <!-- Split Card 4 -->
-      <article class="program-slide rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
+      <article class="program-slide shrink-0 w-[86vw] sm:w-[70vw] lg:w-auto snap-center rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
         <div class="sm:col-span-5 relative h-52 sm:h-full overflow-hidden diagonal-clip bg-snow">
           <img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Персональне ведення" class="w-full h-full object-cover sm:absolute sm:inset-0">
         </div>
@@ -466,7 +455,7 @@
       </article>
 
       <!-- Split Card 5 -->
-      <article class="program-slide rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
+      <article class="program-slide shrink-0 w-[86vw] sm:w-[70vw] lg:w-auto snap-center rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
         <div class="sm:col-span-5 relative h-52 sm:h-full overflow-hidden diagonal-clip bg-snow">
           <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Важка атлетика" class="w-full h-full object-cover sm:absolute sm:inset-0">
         </div>
@@ -487,7 +476,7 @@
       </article>
 
       <!-- Split Card 6 -->
-      <article class="program-slide rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
+      <article class="program-slide shrink-0 w-[86vw] sm:w-[70vw] lg:w-auto snap-center rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
         <div class="sm:col-span-5 relative h-52 sm:h-full overflow-hidden diagonal-clip bg-snow">
           <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Стретчинг та відновлення" class="w-full h-full object-cover sm:absolute sm:inset-0">
         </div>
@@ -521,10 +510,10 @@
         </p>
       </div>
 
-      <!-- Swipeable Reviews Grid -->
-      <div id="reviews-track" class="mt-10 sm:mt-14 grid grid-cols-1 lg:grid-cols-2 gap-6 touch-pan-y select-none">
-        <!-- Review 1 (Page 1) -->
-        <article class="review-slide rounded-3xl overflow-hidden bg-white border border-black/10 shadow-lg grid grid-cols-1 sm:grid-cols-12 min-h-[280px] sm:h-[290px]">
+      <!-- Swipeable Reviews Grid (Horizontal swipe on mobile, 2-col grid on desktop) -->
+      <div id="reviews-track" class="mt-10 sm:mt-14 flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 -mx-4 px-4 lg:mx-0 lg:px-0 lg:pb-0 lg:grid lg:grid-cols-2 lg:gap-6 lg:overflow-visible no-scrollbar">
+        <!-- Review 1 -->
+        <article class="review-slide shrink-0 w-[86vw] sm:w-[70vw] lg:w-auto snap-center rounded-3xl overflow-hidden bg-white border border-black/10 shadow-lg grid grid-cols-1 sm:grid-cols-12 min-h-[280px] sm:h-[290px]">
           <div class="sm:col-span-6 p-6 sm:p-8 flex flex-col justify-between">
             <p class="text-sm sm:text-base text-black/80 leading-relaxed">
               «Отримала найкращу форму саме тут. Жодних черг до тренажерів навіть увечері, а після функціонального тренування одразу йду в сауну.»
@@ -539,8 +528,8 @@
           </div>
         </article>
 
-        <!-- Review 2 (Page 1) -->
-        <article class="review-slide rounded-3xl overflow-hidden bg-white border border-black/10 shadow-lg grid grid-cols-1 sm:grid-cols-12 min-h-[280px] sm:h-[290px]">
+        <!-- Review 2 -->
+        <article class="review-slide shrink-0 w-[86vw] sm:w-[70vw] lg:w-auto snap-center rounded-3xl overflow-hidden bg-white border border-black/10 shadow-lg grid grid-cols-1 sm:grid-cols-12 min-h-[280px] sm:h-[290px]">
           <div class="sm:col-span-6 p-6 sm:p-8 flex flex-col justify-between">
             <p class="text-sm sm:text-base text-black/80 leading-relaxed">
               «Крута атмосфера та музика, яка реально заряджає. Взяв річний PRO зі знижкою і ходжу на вечірній бокс тричі на тиждень.»
@@ -556,7 +545,7 @@
         </article>
 
         <!-- Review 3 -->
-        <article class="review-slide rounded-3xl overflow-hidden bg-white border border-black/10 shadow-lg grid grid-cols-1 sm:grid-cols-12 min-h-[280px] sm:h-[290px]">
+        <article class="review-slide shrink-0 w-[86vw] sm:w-[70vw] lg:w-auto snap-center rounded-3xl overflow-hidden bg-white border border-black/10 shadow-lg grid grid-cols-1 sm:grid-cols-12 min-h-[280px] sm:h-[290px]">
           <div class="sm:col-span-6 p-6 sm:p-8 flex flex-col justify-between">
             <p class="text-sm sm:text-base text-black/80 leading-relaxed">
               «Прийшла на пробне за компанію з подругою і залишилась. Дуже чисті роздягальні, зручний вхід зі смартфона та уважні тренери.»
@@ -572,7 +561,7 @@
         </article>
 
         <!-- Review 4 -->
-        <article class="review-slide rounded-3xl overflow-hidden bg-white border border-black/10 shadow-lg grid grid-cols-1 sm:grid-cols-12 min-h-[280px] sm:h-[290px]">
+        <article class="review-slide shrink-0 w-[86vw] sm:w-[70vw] lg:w-auto snap-center rounded-3xl overflow-hidden bg-white border border-black/10 shadow-lg grid grid-cols-1 sm:grid-cols-12 min-h-[280px] sm:h-[290px]">
           <div class="sm:col-span-6 p-6 sm:p-8 flex flex-col justify-between">
             <p class="text-sm sm:text-base text-black/80 leading-relaxed">
               «Помости Eleiko — це окремий кайф. Тренуюсь перед роботою о 7 ранку, завжди свіже повітря і смачний протеїновий шейк на барі.»
@@ -911,6 +900,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=8"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>

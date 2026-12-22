@@ -151,55 +151,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  document.getElementById('plan-prev')?.addEventListener('click', () => setActivePlan(activePlanIndex - 1));
-  document.getElementById('plan-next')?.addEventListener('click', () => setActivePlan(activePlanIndex + 1));
-  attachSwipe(plansGrid, () => setActivePlan(activePlanIndex + 1), () => setActivePlan(activePlanIndex - 1));
-
-  // 4. Split Programs Pagination (Desktop Arrows + Touch Swipe)
-  const programsTrack = document.getElementById('programs-track');
-  const programSlides = Array.from(document.querySelectorAll('.program-slide'));
-  const totalProgramPages = Math.ceil(programSlides.length / 2);
-  let currentProgramPage = 0;
-
-  const showProgramPage = (page) => {
-    currentProgramPage = (page + totalProgramPages) % totalProgramPages;
-    programSlides.forEach((slide, idx) => {
-      const visible = Math.floor(idx / 2) === currentProgramPage;
-      slide.classList.toggle('hidden', !visible);
-      if (visible) {
-        slide.classList.remove('animate-slide-in');
-        void slide.offsetWidth;
-        slide.classList.add('animate-slide-in');
-      }
-    });
-  };
-
-  document.getElementById('program-prev')?.addEventListener('click', () => showProgramPage(currentProgramPage - 1));
-  document.getElementById('program-next')?.addEventListener('click', () => showProgramPage(currentProgramPage + 1));
-  attachSwipe(programsTrack, () => showProgramPage(currentProgramPage + 1), () => showProgramPage(currentProgramPage - 1));
-
-  // 4.5 Member Reviews Pagination (Arrows + Touch Swipe)
-  const reviewsTrack = document.getElementById('reviews-track');
-  const reviewSlides = Array.from(document.querySelectorAll('.review-slide'));
-  const totalReviewPages = Math.ceil(reviewSlides.length / 2);
-  let currentReviewPage = 0;
-
-  const showReviewPage = (page) => {
-    currentReviewPage = (page + totalReviewPages) % totalReviewPages;
-    reviewSlides.forEach((slide, idx) => {
-      const visible = Math.floor(idx / 2) === currentReviewPage;
-      slide.classList.toggle('hidden', !visible);
-      if (visible) {
-        slide.classList.remove('animate-slide-in');
-        void slide.offsetWidth;
-        slide.classList.add('animate-slide-in');
-      }
-    });
-  };
-
-  document.getElementById('review-prev')?.addEventListener('click', () => showReviewPage(currentReviewPage - 1));
-  document.getElementById('review-next')?.addEventListener('click', () => showReviewPage(currentReviewPage + 1));
-  attachSwipe(reviewsTrack, () => showReviewPage(currentReviewPage + 1), () => showReviewPage(currentReviewPage - 1));
+  // 4. Native CSS Scroll-Snap handles horizontal swipe on mobile for plans, programs, and reviews
 
   // 5. Steps / Zone Accordion & Зал / SPA Switcher
   const bindAccordion = (container) => {
