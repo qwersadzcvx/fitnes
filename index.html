@@ -43,9 +43,9 @@
 </head>
 <body class="bg-obsidian text-snow font-sans antialiased selection:bg-festive selection:text-white overflow-x-hidden">
 
-  <!-- TOP SHELL + HERO WITH FESTIVE BORDER & HANGING LOGO NOTCH (Full 100dvh on desktop) -->
-  <div class="p-2 sm:p-3 bg-obsidian">
-    <div class="relative bg-snow text-obsidian rounded-2xl sm:rounded-3xl border-[6px] sm:border-[8px] border-festive overflow-hidden shadow-2xl lg:min-h-[calc(100dvh-1.5rem)] lg:flex lg:flex-col">
+  <!-- TOP SHELL + HERO WITH FESTIVE BORDER & HANGING LOGO NOTCH (Fits 100dvh on any laptop/desktop) -->
+  <div class="p-1.5 sm:p-2 bg-obsidian">
+    <div class="relative bg-snow text-obsidian rounded-2xl sm:rounded-3xl border-[5px] sm:border-[6px] border-festive overflow-hidden shadow-2xl lg:h-[calc(100dvh-1rem)] lg:flex lg:flex-col">
       
       <!-- Hanging KINETIC Logo Notch (liquid-drop fillets flush with top border) -->
       <a href="#" class="logo-notch !absolute top-0 left-1/2 -translate-x-1/2 z-20 flex items-center px-4 sm:px-9 py-2 sm:py-3 bg-festive text-white font-display font-bold tracking-wider text-xs sm:text-base">
@@ -53,7 +53,7 @@
       </a>
 
       <!-- Header -->
-      <header class="relative px-3 sm:px-8 lg:px-12 h-14 sm:h-20 flex items-center justify-between border-b border-black/10">
+      <header class="relative px-3 sm:px-8 lg:px-10 h-14 sm:h-16 shrink-0 flex items-center justify-between border-b border-black/10">
         <!-- Mobile Menu Button -->
         <button id="mobile-menu-open" type="button" aria-label="Відкрити меню" class="lg:hidden w-11 h-11 -ml-2 flex items-center justify-center rounded-lg hover:bg-black/5 transition-colors duration-200 ease-out">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
@@ -87,16 +87,16 @@
       </header>
 
       <!-- Hero Banner with Athlete Background + 3-Card Directions Panel -->
-      <section class="px-3 sm:px-6 lg:px-10 pt-3 pb-4 sm:pb-5 lg:flex-1 lg:flex lg:flex-col lg:justify-between lg:gap-4">
+      <section class="px-3 sm:px-6 lg:px-8 pt-2.5 pb-3 sm:pb-4 lg:flex-1 lg:min-h-0 lg:flex lg:flex-col lg:justify-between lg:gap-3">
         <!-- Hero Banner with Custom Athlete + Santa Hat Background -->
-        <div class="animate-hero-spring relative bg-[#070709] text-snow rounded-2xl overflow-hidden min-h-[380px] sm:min-h-[360px] lg:flex-1 flex items-center">
-          <!-- Background Image (contain on desktop so Santa hat is never cropped; cover right on mobile) -->
-          <img src="hero-bg.jpg" alt="" aria-hidden="true" class="pointer-events-none select-none absolute inset-0 w-full h-full object-cover object-[78%_18%] sm:object-contain sm:object-right">
+        <div class="animate-hero-spring relative bg-[#070709] text-snow rounded-2xl overflow-hidden min-h-[360px] sm:min-h-[300px] lg:flex-1 lg:min-h-0 flex items-center">
+          <!-- Background Image (full-size cover, framed on athlete's upper body & hat) -->
+          <img src="hero-bg.jpg" alt="" aria-hidden="true" class="pointer-events-none select-none absolute inset-0 w-full h-full object-cover object-[78%_18%] sm:object-[100%_20%]">
           <!-- Left Readability Gradient -->
-          <div class="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#070709] via-[#070709]/85 to-transparent sm:via-[#070709]/55"></div>
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#070709] via-[#070709]/85 to-transparent sm:via-[#070709]/60"></div>
 
           <!-- Festive -25% Ribbon -->
-          <svg class="animate-ribbon-spring pointer-events-none absolute top-0 right-4 sm:right-8 w-20 h-20 sm:w-28 sm:h-28 text-festive/95 drop-shadow-lg z-10" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+          <svg class="animate-ribbon-spring pointer-events-none absolute top-0 right-4 sm:right-8 w-20 h-20 sm:w-24 sm:h-24 text-festive/95 drop-shadow-lg z-10" viewBox="0 0 100 100" fill="none" aria-hidden="true">
             <path d="M12 0h76v82L50 64 12 82V0z" fill="currentColor"/>
             <path d="M18 0h64v72L50 56 18 72V0z" stroke="#F5C451" stroke-width="2" fill="none"/>
             <text x="50" y="34" text-anchor="middle" fill="#FFFFFF" font-family="Unbounded, sans-serif" font-size="14" font-weight="800">-25%</text>
@@ -104,16 +104,16 @@
           </svg>
 
           <!-- Left Content Column -->
-          <div class="relative z-10 p-5 sm:p-10 lg:p-14 max-w-[250px] sm:max-w-xl space-y-4 sm:space-y-5">
-            <h1 class="font-display text-2xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.08] tracking-tight">
+          <div class="relative z-10 p-5 sm:p-8 lg:p-10 max-w-[250px] sm:max-w-xl space-y-3 sm:space-y-4">
+            <h1 class="font-display text-2xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.06] tracking-tight">
               <span class="block text-white">НОВИЙ РІК.</span>
               <span class="block text-festive">НОВА СИЛА.</span>
             </h1>
-            <p class="text-xs sm:text-base text-snow/80 leading-relaxed max-w-sm">
+            <p class="text-xs sm:text-sm lg:text-base text-snow/80 leading-relaxed max-w-sm">
               Тренажерний зал, групові заняття, бокс і сауна без черг.
             </p>
             <div class="pt-1">
-              <button type="button" data-open-modal="Новорічна знижка -25%" class="group inline-flex items-center gap-2.5 sm:gap-3 px-5 sm:px-7 py-3 sm:py-3.5 min-h-[44px] bg-festive text-white font-semibold text-xs sm:text-sm whitespace-nowrap rounded-full hover:bg-festiveHover transition-all duration-200 ease-out shadow-xl">
+              <button type="button" data-open-modal="Новорічна знижка -25%" class="group inline-flex items-center gap-2.5 sm:gap-3 px-5 sm:px-6 py-2.5 sm:py-3 min-h-[42px] bg-festive text-white font-semibold text-xs sm:text-sm whitespace-nowrap rounded-full hover:bg-festiveHover transition-all duration-200 ease-out shadow-xl">
                 <span>Забронювати тренування</span>
                 <svg class="w-4 h-4 shrink-0 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200 ease-out" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10"/>
@@ -123,24 +123,24 @@
           </div>
         </div>
 
-        <!-- Dark Directions Panel with 3 Cards (fits inside 100dvh on desktop) -->
-        <div class="mt-3 lg:mt-0 bg-obsidian text-snow rounded-2xl p-3 sm:p-4 border border-black/10">
-          <div class="flex items-center justify-between mb-2.5 sm:mb-3 px-1">
+        <!-- Dark Directions Panel with 3 Cards (compact so entire Home fits 100dvh) -->
+        <div class="mt-2.5 lg:mt-0 shrink-0 bg-obsidian text-snow rounded-2xl p-2.5 sm:p-3.5 border border-black/10">
+          <div class="flex items-center justify-between mb-2 px-1">
             <div class="flex items-center gap-2">
               <svg class="w-4 h-4 text-festive" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2L12 2z"/>
               </svg>
-              <span class="font-display text-sm sm:text-base font-bold">Напрямки</span>
+              <span class="font-display text-xs sm:text-sm font-bold">Напрямки</span>
             </div>
-            <a href="#programs" class="text-xs sm:text-sm text-snow/75 hover:text-white inline-flex items-center gap-1 transition-colors">
+            <a href="#programs" class="text-xs text-snow/75 hover:text-white inline-flex items-center gap-1 transition-colors">
               <span>Всі напрямки</span>
               <span aria-hidden="true">→</span>
             </a>
           </div>
 
-          <div id="hero-zones" class="grid grid-cols-3 gap-2 sm:gap-3 md:gap-4">
+          <div id="hero-zones" class="grid grid-cols-3 gap-2 sm:gap-3">
             <!-- Zone 1 -->
-            <a href="#programs" class="zone-card aspect-[4/5] md:aspect-auto md:h-36 lg:h-40 group relative rounded-xl md:rounded-2xl overflow-hidden bg-charcoal block border border-white/10">
+            <a href="#programs" class="zone-card aspect-[4/5] md:aspect-auto md:h-28 lg:h-32 group relative rounded-xl md:rounded-2xl overflow-hidden bg-charcoal block border border-white/10">
               <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=80" alt="Тренажерний зал з гантелями та штангами" class="w-full h-full object-cover opacity-75 group-hover:scale-105 transition-transform duration-300 ease-out">
               <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/35 to-transparent"></div>
               <div class="zone-copy absolute bottom-2.5 left-2.5 right-2.5 md:bottom-4 md:left-4 md:right-4 text-snow">
@@ -155,7 +155,7 @@
             </a>
 
             <!-- Zone 2 -->
-            <a href="#programs" class="zone-card aspect-[4/5] md:aspect-auto md:h-36 lg:h-40 group relative rounded-xl md:rounded-2xl overflow-hidden bg-charcoal block border border-white/10">
+            <a href="#programs" class="zone-card aspect-[4/5] md:aspect-auto md:h-28 lg:h-32 group relative rounded-xl md:rounded-2xl overflow-hidden bg-charcoal block border border-white/10">
               <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80" alt="Групові та інтенсивні тренування" class="w-full h-full object-cover opacity-75 group-hover:scale-105 transition-transform duration-300 ease-out">
               <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/35 to-transparent"></div>
               <div class="zone-copy absolute bottom-2.5 left-2.5 right-2.5 md:bottom-4 md:left-4 md:right-4 text-snow">
@@ -170,7 +170,7 @@
             </a>
 
             <!-- Zone 3 -->
-            <a href="#steps" data-select-zone="spa" class="zone-card aspect-[4/5] md:aspect-auto md:h-36 lg:h-40 group relative rounded-xl md:rounded-2xl overflow-hidden bg-charcoal block border border-white/10">
+            <a href="#steps" data-select-zone="spa" class="zone-card aspect-[4/5] md:aspect-auto md:h-28 lg:h-32 group relative rounded-xl md:rounded-2xl overflow-hidden bg-charcoal block border border-white/10">
               <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=900&q=80" alt="Зона сауни та відновлення" class="w-full h-full object-cover opacity-75 group-hover:scale-105 transition-transform duration-300 ease-out">
               <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/35 to-transparent"></div>
               <div class="zone-copy absolute bottom-2.5 left-2.5 right-2.5 md:bottom-4 md:left-4 md:right-4 text-snow">
