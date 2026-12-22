@@ -64,7 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
       billingBtns.forEach((b) => {
         const active = b.dataset.period === period;
         b.classList.toggle('bg-obsidian', active);
-        b.classList.toggle('text-snow', active);
+        b.classList.toggle('text-white', active);
         b.classList.toggle('shadow-sm', active);
         b.classList.toggle('text-black/70', !active);
       });
