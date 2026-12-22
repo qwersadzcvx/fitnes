@@ -254,19 +254,11 @@ document.addEventListener('DOMContentLoaded', () => {
     gymContent?.classList.toggle('hidden', zone !== 'gym');
     spaContent?.classList.toggle('hidden', zone !== 'spa');
 
-    // Keep first item open in the active zone for consistent height
-    const activeContainer = zone === 'spa' ? spaContent : gymContent;
-    if (activeContainer) {
-      activeContainer.classList.remove('animate-slide-in');
-      void activeContainer.offsetWidth;
-      activeContainer.classList.add('animate-slide-in');
-    }
-    activeContainer?.querySelectorAll('.faq-btn').forEach((b, idx) => {
-      const open = idx === 0;
-      b.setAttribute('aria-expanded', open ? 'true' : 'false');
-      b.nextElementSibling?.classList.toggle('hidden', !open);
-      b.querySelector('svg')?.classList.toggle('rotate-45', open);
-      b.querySelector('svg')?.classList.toggle('text-gold', open);
+    // Keep all accordion items collapsed by default when switching zones
+    activeContainer?.querySelectorAll('.faq-btn').forEach((b) => {
+      b.setAttribute('aria-expanded', 'false');
+      b.nextElementSibling?.classList.add('hidden');
+      b.querySelector('svg')?.classList.remove('rotate-45', 'text-gold');
     });
   };
 
