@@ -370,33 +370,17 @@
 
   <!-- SECTION 4: SPLIT DIAGONAL PROGRAMS SLIDER (With Touch Swipe + Desktop Arrows, NO numbered tags) -->
   <section id="programs" class="py-16 sm:py-24 px-4 sm:px-8 lg:px-12 max-w-7xl mx-auto">
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
-      <div class="max-w-2xl">
-        <h2 class="font-display text-2xl sm:text-4xl font-bold leading-tight">
-          Напрямки, які дають відчутний прогрес
-        </h2>
-        <p class="mt-3 text-sm sm:text-base text-snow/70">
-          Поєднуйте силову базу, інтенсивне кардіо та мобільність в одному абонементі. Свайпайте або гортайте стрілками.
-        </p>
-      </div>
-
-      <!-- Prev / Next Arrows (Visible on both mobile & desktop) -->
-      <div class="flex items-center gap-2 shrink-0">
-        <button type="button" id="program-prev" aria-label="Попередні напрямки" class="w-11 h-11 rounded-xl border border-white/20 flex items-center justify-center text-snow hover:bg-festive hover:border-festive transition-colors duration-200 ease-out">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
-          </svg>
-        </button>
-        <button type="button" id="program-next" aria-label="Наступні напрямки" class="w-11 h-11 rounded-xl border border-white/20 flex items-center justify-center text-snow hover:bg-festive hover:border-festive transition-colors duration-200 ease-out">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
-          </svg>
-        </button>
-      </div>
+    <div class="max-w-2xl">
+      <h2 class="font-display text-2xl sm:text-4xl font-bold leading-tight">
+        Напрямки, які дають відчутний прогрес
+      </h2>
+      <p class="mt-3 text-sm sm:text-base text-snow/70">
+        Поєднуйте силову базу, інтенсивне кардіо та мобільність в одному абонементі.
+      </p>
     </div>
 
-    <!-- Swipeable Split Cards Container -->
-    <div id="programs-track" class="mt-8 sm:mt-12 grid grid-cols-1 lg:grid-cols-2 gap-5 touch-pan-y select-none">
+    <!-- Programs Grid -->
+    <div id="programs-track" class="mt-8 sm:mt-12 grid grid-cols-1 lg:grid-cols-2 gap-5">
       <!-- Split Card 1 -->
       <article class="program-slide rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
         <div class="sm:col-span-5 relative h-52 sm:h-full overflow-hidden diagonal-clip bg-snow">
@@ -439,8 +423,8 @@
         </div>
       </article>
 
-      <!-- Split Card 3 (Page 2) -->
-      <article class="program-slide hidden rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
+      <!-- Split Card 3 -->
+      <article class="program-slide rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
         <div class="sm:col-span-5 relative h-52 sm:h-full overflow-hidden diagonal-clip bg-snow">
           <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Мобільність і пілатес" class="w-full h-full object-cover sm:absolute sm:inset-0">
         </div>
@@ -460,8 +444,8 @@
         </div>
       </article>
 
-      <!-- Split Card 4 (Page 2) -->
-      <article class="program-slide hidden rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
+      <!-- Split Card 4 -->
+      <article class="program-slide rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
         <div class="sm:col-span-5 relative h-52 sm:h-full overflow-hidden diagonal-clip bg-snow">
           <img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Персональне ведення" class="w-full h-full object-cover sm:absolute sm:inset-0">
         </div>
@@ -481,8 +465,8 @@
         </div>
       </article>
 
-      <!-- Split Card 5 (Page 3) -->
-      <article class="program-slide hidden rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
+      <!-- Split Card 5 -->
+      <article class="program-slide rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
         <div class="sm:col-span-5 relative h-52 sm:h-full overflow-hidden diagonal-clip bg-snow">
           <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Важка атлетика" class="w-full h-full object-cover sm:absolute sm:inset-0">
         </div>
@@ -502,8 +486,8 @@
         </div>
       </article>
 
-      <!-- Split Card 6 (Page 3) -->
-      <article class="program-slide hidden rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
+      <!-- Split Card 6 -->
+      <article class="program-slide rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
         <div class="sm:col-span-5 relative h-52 sm:h-full overflow-hidden diagonal-clip bg-snow">
           <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Стретчинг та відновлення" class="w-full h-full object-cover sm:absolute sm:inset-0">
         </div>
