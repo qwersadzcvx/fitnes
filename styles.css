@@ -21,19 +21,19 @@
   content: "";
   position: absolute;
   top: 0;
-  width: 18px;
-  height: 16px;
+  width: 14px;
+  height: 12px;
   pointer-events: none;
 }
 
 .logo-notch::before {
-  left: -16px;
-  background: radial-gradient(circle at 0 100%, transparent 15.5px, #DC2626 16px);
+  left: -12px;
+  background: radial-gradient(circle at 0 100%, transparent 11.5px, #DC2626 12px);
 }
 
 .logo-notch::after {
-  right: -16px;
-  background: radial-gradient(circle at 100% 100%, transparent 15.5px, #DC2626 16px);
+  right: -12px;
+  background: radial-gradient(circle at 100% 100%, transparent 11.5px, #DC2626 12px);
 }
 
 /* Scroll-reveal animations (spring ease-out) */
