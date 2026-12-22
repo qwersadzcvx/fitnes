@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="uk" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KINETIC — Новорічний фітнес-клуб у Києві | Знижка -25%</title>
+  <meta name="description" content="KINETIC — преміальний фітнес-клуб у Києві. Новорічна пропозиція -25% на абонементи: силовий зал, функціонал, бокс та SPA-зона.">
+  <meta property="og:title" content="KINETIC — Новорічна пропозиція -25%">
+  <meta property="og:description" content="Почни рік у найкращій формі. Абонементи зі святковою знижкою до 31 грудня.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#111317',
+            charcoal: '#1B1E24',
+            snow: '#F3F4F6',
+            snowDark: '#E5E7EB',
+            festive: '#DC2626',
+            festiveHover: '#B91C1C',
+            gold: '#F5C451',
+          },
+          fontFamily: {
+            display: ['Unbounded', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+          transitionTimingFunction: {
+            'out-expo': 'cubic-bezier(0, 0, 0.2, 1)',
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-obsidian text-snow font-sans antialiased selection:bg-festive selection:text-white overflow-x-hidden">
+
+  <!-- TOP SHELL + HERO WITH FESTIVE BORDER & HANGING LOGO NOTCH -->
+  <div class="p-2 sm:p-4 lg:p-6 bg-obsidian">
+    <div class="relative bg-snow text-obsidian rounded-2xl sm:rounded-3xl border-[6px] sm:border-[8px] border-festive overflow-hidden shadow-2xl">
+      
+      <!-- Hanging KINETIC Logo Notch (liquid-drop fillets flush with top border) -->
+      <a href="#" class="logo-notch !absolute top-0 left-1/2 -translate-x-1/2 z-20 flex items-center px-7 sm:px-9 py-2.5 sm:py-3 bg-festive text-white font-display font-bold tracking-wider text-sm sm:text-base">
+        <span>KINETIC</span>
+      </a>
+
+      <!-- Header -->
+      <header class="relative px-4 sm:px-8 lg:px-12 h-16 sm:h-20 flex items-center justify-between border-b border-black/10">
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-open" type="button" aria-label="Відкрити меню" class="lg:hidden w-11 h-11 -ml-2 flex items-center justify-center rounded-lg hover:bg-black/5 transition-colors duration-200 ease-out">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/>
+          </svg>
+        </button>
+
+        <!-- Desktop Left Nav -->
+        <nav class="hidden lg:flex items-center gap-2 text-sm font-bold tracking-tight" aria-label="Основна навігація">
+          <a href="#programs" class="relative px-3.5 py-2 rounded-xl hover:bg-black/5 hover:text-festive transition-all duration-200 ease-out after:absolute after:bottom-1 after:left-3.5 after:right-3.5 after:h-0.5 after:bg-festive after:scale-x-0 hover:after:scale-x-100 after:origin-left after:transition-transform after:duration-200 after:ease-out">Напрямки</a>
+          <a href="#memberships" class="relative px-3.5 py-2 rounded-xl hover:bg-black/5 hover:text-festive transition-all duration-200 ease-out after:absolute after:bottom-1 after:left-3.5 after:right-3.5 after:h-0.5 after:bg-festive after:scale-x-0 hover:after:scale-x-100 after:origin-left after:transition-transform after:duration-200 after:ease-out">Абонементи</a>
+          <a href="#reviews" class="relative px-3.5 py-2 rounded-xl hover:bg-black/5 hover:text-festive transition-all duration-200 ease-out after:absolute after:bottom-1 after:left-3.5 after:right-3.5 after:h-0.5 after:bg-festive after:scale-x-0 hover:after:scale-x-100 after:origin-left after:transition-transform after:duration-200 after:ease-out">Відгуки</a>
+        </nav>
+
+        <!-- Spacer for hanging center logo -->
+        <div class="w-32 hidden lg:block" aria-hidden="true"></div>
+
+        <!-- Desktop Right Nav -->
+        <div class="hidden lg:flex items-center gap-2 text-sm font-bold tracking-tight">
+          <a href="#steps" class="relative px-3.5 py-2 rounded-xl hover:bg-black/5 hover:text-festive transition-all duration-200 ease-out after:absolute after:bottom-1 after:left-3.5 after:right-3.5 after:h-0.5 after:bg-festive after:scale-x-0 hover:after:scale-x-100 after:origin-left after:transition-transform after:duration-200 after:ease-out">Як почати</a>
+          <a href="#contacts" class="relative px-3.5 py-2 rounded-xl hover:bg-black/5 hover:text-festive transition-all duration-200 ease-out after:absolute after:bottom-1 after:left-3.5 after:right-3.5 after:h-0.5 after:bg-festive after:scale-x-0 hover:after:scale-x-100 after:origin-left after:transition-transform after:duration-200 after:ease-out">Контакти</a>
+          <button type="button" data-open-modal="Пробне тренування" class="ml-3 px-5 py-2.5 min-h-[44px] bg-obsidian text-snow rounded-xl font-bold hover:bg-festive hover:-translate-y-0.5 shadow-sm hover:shadow-md transition-all duration-200 ease-out">
+            Пробний візит
+          </button>
+        </div>
+
+        <!-- Mobile Quick CTA -->
+        <button type="button" data-open-modal="Пробне тренування" class="lg:hidden px-3.5 py-2 min-h-[44px] bg-obsidian text-snow text-xs font-semibold rounded-xl">
+          Пробне
+        </button>
+      </header>
+
+      <!-- Hero Banner + 3-Card Showcase -->
+      <section class="px-4 sm:px-8 lg:px-12 pt-5 pb-8 sm:pb-12">
+        <!-- Long Horizontal Banner with Spring Animation & New Year Ribbon -->
+        <div class="animate-hero-spring relative bg-obsidian text-snow rounded-2xl p-6 sm:p-10 lg:p-14 flex flex-col lg:flex-row lg:items-end justify-between gap-6 overflow-hidden">
+          <svg class="animate-ribbon-spring pointer-events-none hidden sm:block absolute top-0 right-6 w-28 h-28 sm:w-32 sm:h-32 text-festive/95 drop-shadow-lg" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+            <path d="M12 0h76v82L50 64 12 82V0z" fill="currentColor"/>
+            <path d="M18 0h64v72L50 56 18 72V0z" stroke="#F5C451" stroke-width="2" fill="none"/>
+            <text x="50" y="38" text-anchor="middle" fill="#FFFFFF" font-family="Unbounded, sans-serif" font-size="14" font-weight="800" letter-spacing="0.5">-25%</text>
+          </svg>
+
+          <!-- Subtle Snowflake Accents -->
+          <svg class="pointer-events-none absolute bottom-4 right-6 w-20 h-20 text-white/[0.04]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"/>
+          </svg>
+
+          <div class="max-w-3xl pt-2">
+            <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.08] tracking-tight">
+              НОВИЙ РІК.<br>НОВА СИЛА.
+            </h1>
+          </div>
+          <div class="max-w-md lg:pr-28 flex flex-col gap-4 z-10">
+            <p class="text-sm sm:text-base text-snow/80 leading-relaxed">
+              Фітнес-клуб KINETIC у Києві: тренажерний зал, групові заняття, бокс і сауна без черг. Пропозиція діє до 31 грудня.
+            </p>
+            <div class="flex flex-wrap gap-3">
+              <button type="button" data-open-modal="Новорічна знижка -25%" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 min-h-[44px] bg-festive text-white font-semibold text-sm rounded-xl hover:bg-festiveHover transition-colors duration-200 ease-out shadow-lg">
+                <span>Забронювати зі знижкою</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3-Column Visual Zones (Clear labels & explanations) -->
+        <div class="relative mt-4 sm:mt-6">
+          <div id="hero-zones" class="grid grid-cols-1 md:grid-cols-3 gap-3 sm:gap-4">
+            <!-- Zone 1 -->
+            <a href="#programs" class="zone-card group relative rounded-2xl overflow-hidden bg-charcoal aspect-[4/3] sm:aspect-[5/4] block">
+              <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=80" alt="Тренажерний зал з гантелями та штангами" class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-300 ease-out">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/20"></div>
+              <div class="zone-badge absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-obsidian/80 backdrop-blur-sm border border-white/15 text-[11px] font-semibold text-gold">
+                Силова зона
+              </div>
+              <div class="zone-copy absolute bottom-4 left-4 right-4 text-snow">
+                <h2 class="font-display text-base sm:text-lg font-bold">Тренажерний зал</h2>
+                <p class="mt-1 text-xs text-snow/80">Вільні ваги, штанги, гантелі та сучасні тренажери</p>
+              </div>
+            </a>
+
+            <!-- Zone 2 -->
+            <a href="#programs" class="zone-card group relative rounded-2xl overflow-hidden bg-charcoal aspect-[4/3] sm:aspect-[5/4] block">
+              <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80" alt="Групові та інтенсивні тренування" class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-300 ease-out">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/20"></div>
+              <div class="zone-badge absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-obsidian/80 backdrop-blur-sm border border-white/15 text-[11px] font-semibold text-gold">
+                Заняття з тренером
+              </div>
+              <div class="zone-copy absolute bottom-4 left-4 right-4 text-snow">
+                <h2 class="font-display text-base sm:text-lg font-bold">Групові та бокс</h2>
+                <p class="mt-1 text-xs text-snow/80">Ринг, функціональні тренування й бігова зона</p>
+              </div>
+            </a>
+
+            <!-- Zone 3 -->
+            <a href="#steps" data-select-zone="spa" class="zone-card group relative rounded-2xl overflow-hidden bg-charcoal aspect-[4/3] sm:aspect-[5/4] block">
+              <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=900&q=80" alt="Зона сауни та відновлення" class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-300 ease-out">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/20"></div>
+              <div class="zone-badge absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-obsidian/80 backdrop-blur-sm border border-white/15 text-[11px] font-semibold text-gold">
+                Відновлення
+              </div>
+              <div class="zone-copy absolute bottom-4 left-4 right-4 text-snow">
+                <h2 class="font-display text-base sm:text-lg font-bold">Сауна та відпочинок</h2>
+                <p class="mt-1 text-xs text-snow/80">Фінська парна, хамам і спортивний масаж</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- SECTION 2: SQUARE BLOCK WITH SANTA BEARD + CLUB PASS -->
+  <section id="club" class="py-16 sm:py-24 px-4 sm:px-8 lg:px-12 max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+      <!-- Left: Square Image + Tilted Club Pass -->
+      <div class="lg:col-span-5 relative pb-10 sm:pb-12">
+        <div class="relative rounded-2xl overflow-hidden aspect-square bg-charcoal border border-white/10">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=900&q=80" loading="lazy" alt="Тренування в клубі KINETIC" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+        </div>
+
+        <!-- Floating Tilted Club Pass Card -->
+        <div class="animate-float-pass absolute -bottom-1 right-1 sm:-right-6 w-60 sm:w-68 p-4 sm:p-5 rounded-xl bg-charcoal/95 backdrop-blur-md border border-gold/30 shadow-2xl transition-transform duration-300 ease-out z-10">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-display text-xs font-bold tracking-wider text-gold">WINTER PASS</span>
+            <svg class="w-5 h-5 text-festive" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2l2.4 5.2L20 8l-4 4 1 5.8L12 15l-5 2.8 1-5.8-4-4 5.6-.8L12 2z"/>
+            </svg>
+          </div>
+          <div class="space-y-1">
+            <p class="text-xs text-snow/60 uppercase tracking-wider">Святковий доступ</p>
+            <p class="font-display text-sm font-semibold text-snow">06:00 — 23:00 Щодня</p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-xs text-snow/75">
+            <span>NFC-вхід зі смартфона</span>
+            <span class="font-semibold text-gold">-25%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Heading + 2-Column Copy + Action Button -->
+      <div class="lg:col-span-7 space-y-6">
+        <h2 class="font-display text-2xl sm:text-4xl font-bold leading-tight">
+          Подаруй собі силу, яку не зіпсує жодне застілля
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-sm sm:text-base text-snow/75 leading-relaxed">
+          <p>
+            Ми обмежили кількість активних резидентів до 450 осіб, щоб навіть у січні після свят у залі не було черг до стійок і тренажерів.
+          </p>
+          <p>
+            Кожен новорічний абонемент включає ввідний інструктаж, аналіз складу тіла InBody та доступ до фінської сауни. Заморозка картки — в один клік.
+          </p>
+        </div>
+        <div class="pt-2 flex justify-start sm:justify-end">
+          <button type="button" data-open-modal="Святковий гостьовий візит" class="group inline-flex items-center gap-4 pl-6 pr-1.5 py-1.5 min-h-[48px] bg-charcoal border border-gold/40 text-snow rounded-full text-sm font-semibold hover:bg-festive hover:border-festive transition-all duration-200 ease-out shadow-lg">
+            <span>Отримати гостьовий візит</span>
+            <span class="w-9 h-9 rounded-full bg-gold text-obsidian flex items-center justify-center shrink-0 group-hover:bg-white group-hover:text-festive group-hover:scale-105 transition-all duration-200 ease-out">
+              <svg class="w-4 h-4 group-hover:translate-x-0.5 transition-transform duration-200 ease-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: NEW YEAR MEMBERSHIPS WITH SANTA HAT ON DISCOUNT CARD & SWIPE -->
+  <section id="memberships" class="bg-snow text-obsidian py-16 sm:py-24 overflow-hidden">
+    <div class="px-4 sm:px-8 lg:px-12 max-w-7xl mx-auto text-center">
+      <h2 class="font-display text-2xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
+        Новорічна пропозиція на абонементи
+      </h2>
+      <p class="mt-3 text-sm sm:text-base text-black/65 max-w-xl mx-auto">
+        Фіксуйте святкову знижку -25% до 31 грудня. Активація картки можлива будь-коли до кінця січня.
+      </p>
+
+      <!-- Billing Period Toggle Switch -->
+      <div class="mt-7 inline-flex items-center p-1.5 bg-snowDark rounded-xl border border-black/10" role="group" aria-label="Період оплати">
+        <button type="button" id="toggle-monthly" class="billing-toggle px-5 py-2.5 min-h-[44px] rounded-lg text-sm font-semibold transition-all duration-200 ease-out bg-obsidian text-snow shadow-sm" data-period="monthly">
+          Щомісяця
+        </button>
+        <button type="button" id="toggle-yearly" class="billing-toggle px-5 py-2.5 min-h-[44px] rounded-lg text-sm font-semibold transition-all duration-200 ease-out text-black/70 hover:text-obsidian" data-period="yearly">
+          Річний (-25%)
+        </button>
+      </div>
+    </div>
+
+    <!-- Carousel Wrapper -->
+    <div class="mt-10 sm:mt-14 px-4 sm:px-8 max-w-7xl mx-auto">
+      <div class="flex items-center justify-between mb-6">
+        <p class="text-xs sm:text-sm font-medium text-black/60">Свайпніть на телефоні або перемикайте стрілками</p>
+        <div class="flex items-center gap-2">
+          <button type="button" id="plan-prev" aria-label="Попередній тариф" class="w-11 h-11 rounded-xl border border-black/15 flex items-center justify-center hover:bg-obsidian hover:text-snow transition-colors duration-200 ease-out">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+            </svg>
+          </button>
+          <button type="button" id="plan-next" aria-label="Наступний тариф" class="w-11 h-11 rounded-xl border border-black/15 flex items-center justify-center hover:bg-obsidian hover:text-snow transition-colors duration-200 ease-out">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- 4 Membership Cards -->
+      <div id="plans-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch pt-4">
+        <!-- Plan 1 -->
+        <article class="plan-card cursor-pointer rounded-2xl border-2 border-black/10 bg-white p-5 flex flex-col justify-between transition-all duration-200 ease-out" data-index="0" data-plan="DAYLIGHT">
+          <div>
+            <div class="relative rounded-xl overflow-hidden aspect-[4/3] mb-4 bg-snowDark">
+              <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=700&q=80" loading="lazy" alt="Ранкові тренування" class="w-full h-full object-cover">
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-display text-base font-bold">DAYLIGHT</h3>
+              <span class="text-xs font-mono text-black/55 whitespace-nowrap shrink-0">06:00–16:00</span>
+            </div>
+            <div class="mt-2.5 flex items-baseline gap-2">
+              <span class="plan-price font-display text-2xl font-extrabold" data-monthly="1 950 ₴" data-yearly="1 460 ₴">1 950 ₴</span>
+              <span class="plan-old text-xs line-through text-black/40 whitespace-nowrap" data-monthly="2 400 ₴" data-yearly="1 950 ₴">2 400 ₴</span>
+              <span class="text-xs text-black/60 whitespace-nowrap">/ міс</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm text-black/75 border-t border-black/10 pt-4">
+              <li>Доступ до тренажерного залу</li>
+              <li>Ввідне тренування з тренером</li>
+              <li>Заморозка на 14 днів</li>
+            </ul>
+          </div>
+          <button type="button" data-open-modal="Тариф DAYLIGHT" data-modal-type="plan" class="mt-6 w-full py-3.5 min-h-[44px] rounded-xl border border-obsidian font-semibold text-sm hover:bg-obsidian hover:text-snow transition-colors duration-200 ease-out">
+            Забронювати
+          </button>
+        </article>
+
+        <!-- Plan 2 (Featured New Year Discount Card with lowered Santa Hat) -->
+        <div class="relative flex flex-col lg:-translate-y-2">
+          <article class="plan-card is-active relative z-10 flex-1 cursor-pointer rounded-2xl border-2 border-festive bg-obsidian text-snow p-5 flex flex-col justify-between shadow-2xl transition-all duration-200 ease-out" data-index="1" data-plan="PRO UNLIMITED">
+            <!-- Контактна тінь під шапкою -->
+            <div class="pointer-events-none absolute inset-0 rounded-2xl overflow-hidden">
+              <div class="absolute -top-4 -right-12 w-40 h-28 rounded-full bg-black/75 blur-md rotate-[34deg]"></div>
+            </div>
+
+            <div class="relative z-10">
+              <div class="relative rounded-xl overflow-hidden aspect-[4/3] mb-4 bg-charcoal">
+                <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=700&q=80" loading="lazy" alt="Безлімітний абонемент" class="w-full h-full object-cover">
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-display text-base font-bold text-gold">PRO UNLIMITED</h3>
+                <span class="text-xs font-mono text-snow/70 whitespace-nowrap shrink-0">06:00–23:00</span>
+              </div>
+              <div class="mt-2.5 flex items-baseline gap-2">
+                <span class="plan-price font-display text-2xl font-extrabold text-white" data-monthly="2 450 ₴" data-yearly="2 100 ₴">2 450 ₴</span>
+                <span class="plan-old text-xs line-through text-snow/45 whitespace-nowrap" data-monthly="3 200 ₴" data-yearly="2 800 ₴">3 200 ₴</span>
+                <span class="text-xs text-snow/70 whitespace-nowrap">/ міс</span>
+              </div>
+              <p class="mt-1.5 text-xs font-semibold text-gold">Новорічна вигода до -25%</p>
+              <ul class="mt-3 space-y-2 text-sm text-snow/85 border-t border-white/15 pt-4">
+                <li>Повний безліміт у всі зони клубу</li>
+                <li>Групові тренування та бокс включено</li>
+                <li>SPA-зона, сауна та 2 гостьові візити</li>
+              </ul>
+            </div>
+          <button type="button" data-open-modal="PRO UNLIMITED" data-modal-type="plan" class="mt-6 w-full py-3.5 min-h-[44px] rounded-xl bg-festive text-white font-semibold text-sm hover:bg-festiveHover transition-colors duration-200 ease-out shadow-lg">
+            Забронювати
+          </button>
+          </article>
+
+          <!-- Опущена новорічна шапка поверх кута картки -->
+          <img src="hat-front.png" alt="" aria-hidden="true" class="pointer-events-none select-none absolute -top-7 -right-6 sm:-top-10 sm:-right-16 w-28 sm:w-44 h-auto z-20 rotate-[34deg] drop-shadow-[0_6px_12px_rgba(0,0,0,0.45)]">
+        </div>
+
+        <!-- Plan 3 -->
+        <article class="plan-card cursor-pointer rounded-2xl border-2 border-black/10 bg-white p-5 flex flex-col justify-between transition-all duration-200 ease-out" data-index="2" data-plan="COACH +">
+          <div>
+            <div class="relative rounded-xl overflow-hidden aspect-[4/3] mb-4 bg-snowDark">
+              <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=700&q=80" loading="lazy" alt="Персональний коучинг" class="w-full h-full object-cover">
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-display text-base font-bold">COACH +</h3>
+              <span class="text-xs font-mono text-black/55 whitespace-nowrap shrink-0">8 занять</span>
+            </div>
+            <div class="mt-2.5 flex items-baseline gap-2">
+              <span class="plan-price font-display text-2xl font-extrabold" data-monthly="5 600 ₴" data-yearly="4 800 ₴">5 600 ₴</span>
+              <span class="plan-old text-xs line-through text-black/40 whitespace-nowrap" data-monthly="6 900 ₴" data-yearly="6 400 ₴">6 900 ₴</span>
+              <span class="text-xs text-black/60 whitespace-nowrap">/ міс</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm text-black/75 border-t border-black/10 pt-4">
+              <li>Усе з тарифу PRO UNLIMITED</li>
+              <li>8 персональних занять із тренером</li>
+              <li>Персональний план харчування</li>
+            </ul>
+          </div>
+          <button type="button" data-open-modal="Тариф COACH +" data-modal-type="plan" class="mt-6 w-full py-3.5 min-h-[44px] rounded-xl border border-obsidian font-semibold text-sm hover:bg-obsidian hover:text-snow transition-colors duration-200 ease-out">
+            Забронювати
+          </button>
+        </article>
+
+        <!-- Plan 4 -->
+        <article class="plan-card cursor-pointer rounded-2xl border-2 border-black/10 bg-white p-5 flex flex-col justify-between transition-all duration-200 ease-out" data-index="3" data-plan="WEEKEND">
+          <div>
+            <div class="relative rounded-xl overflow-hidden aspect-[4/3] mb-4 bg-snowDark">
+              <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80" loading="lazy" alt="Тренування вихідного дня" class="w-full h-full object-cover">
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-display text-base font-bold">WEEKEND</h3>
+              <span class="text-xs font-mono text-black/55 whitespace-nowrap shrink-0">Пт–Нд</span>
+            </div>
+            <div class="mt-2.5 flex items-baseline gap-2">
+              <span class="plan-price font-display text-2xl font-extrabold" data-monthly="1 450 ₴" data-yearly="1 200 ₴">1 450 ₴</span>
+              <span class="plan-old text-xs line-through text-black/40 whitespace-nowrap" data-monthly="1 850 ₴" data-yearly="1 600 ₴">1 850 ₴</span>
+              <span class="text-xs text-black/60 whitespace-nowrap">/ міс</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm text-black/75 border-t border-black/10 pt-4">
+              <li>Доступ у п'ятницю, суботу та неділю</li>
+              <li>Всі групові класи та SPA-зона</li>
+              <li>Безкоштовне паркування 3 год</li>
+            </ul>
+          </div>
+          <button type="button" data-open-modal="Тариф WEEKEND" data-modal-type="plan" class="mt-6 w-full py-3.5 min-h-[44px] rounded-xl border border-obsidian font-semibold text-sm hover:bg-obsidian hover:text-snow transition-colors duration-200 ease-out">
+            Забронювати
+          </button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: SPLIT DIAGONAL PROGRAMS SLIDER (With Touch Swipe + Desktop Arrows, NO numbered tags) -->
+  <section id="programs" class="py-16 sm:py-24 px-4 sm:px-8 lg:px-12 max-w-7xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+      <div class="max-w-2xl">
+        <h2 class="font-display text-2xl sm:text-4xl font-bold leading-tight">
+          Напрямки, які дають відчутний прогрес
+        </h2>
+        <p class="mt-3 text-sm sm:text-base text-snow/70">
+          Поєднуйте силову базу, інтенсивне кардіо та мобільність в одному абонементі. Свайпайте або гортайте стрілками.
+        </p>
+      </div>
+
+      <!-- Desktop Prev / Next Arrows -->
+      <div class="hidden md:flex items-center gap-2 shrink-0">
+        <button type="button" id="program-prev" aria-label="Попередні напрямки" class="w-11 h-11 rounded-xl border border-white/20 flex items-center justify-center text-snow hover:bg-festive hover:border-festive transition-colors duration-200 ease-out">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+          </svg>
+        </button>
+        <button type="button" id="program-next" aria-label="Наступні напрямки" class="w-11 h-11 rounded-xl border border-white/20 flex items-center justify-center text-snow hover:bg-festive hover:border-festive transition-colors duration-200 ease-out">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Swipeable Split Cards Container -->
+    <div id="programs-track" class="mt-8 sm:mt-12 grid grid-cols-1 lg:grid-cols-2 gap-5 touch-pan-y select-none">
+      <!-- Split Card 1 -->
+      <article class="program-slide rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
+        <div class="sm:col-span-5 relative h-52 sm:h-full overflow-hidden diagonal-clip bg-snow">
+          <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Силовий та функціональний тренінг" class="w-full h-full object-cover sm:absolute sm:inset-0">
+        </div>
+        <div class="sm:col-span-7 p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <h3 class="font-display text-xl font-bold">Strength &amp; Conditioning</h3>
+            <p class="mt-3 text-sm text-snow/75 leading-relaxed">
+              Робота з базовими вправами на олімпійських помостах під наглядом сертифікованих тренерів. Ідеально для росту сили та м'язового тонусу.
+            </p>
+          </div>
+          <button type="button" data-open-modal="Strength & Conditioning" data-modal-type="group" class="mt-4 self-start inline-flex items-center gap-2 text-sm font-semibold text-gold hover:underline min-h-[44px]">
+            <span>Записатися в групу</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/>
+            </svg>
+          </button>
+        </div>
+      </article>
+
+      <!-- Split Card 2 -->
+      <article class="program-slide rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
+        <div class="sm:col-span-5 relative h-52 sm:h-full overflow-hidden diagonal-clip bg-snow">
+          <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Бокс та інтервальні тренування" class="w-full h-full object-cover sm:absolute sm:inset-0">
+        </div>
+        <div class="sm:col-span-7 p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <h3 class="font-display text-xl font-bold">Boxing &amp; Metabolic HIIT</h3>
+            <p class="mt-3 text-sm text-snow/75 leading-relaxed">
+              Вибухова витривалість, постановка удару та спалювання до 700 ккал за 50 хвилин. Ринг, мішки та робота в парах для будь-якого рівня.
+            </p>
+          </div>
+          <button type="button" data-open-modal="Boxing & HIIT" data-modal-type="group" class="mt-4 self-start inline-flex items-center gap-2 text-sm font-semibold text-gold hover:underline min-h-[44px]">
+            <span>Записатися в групу</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/>
+            </svg>
+          </button>
+        </div>
+      </article>
+
+      <!-- Split Card 3 (Page 2) -->
+      <article class="program-slide hidden rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
+        <div class="sm:col-span-5 relative h-52 sm:h-full overflow-hidden diagonal-clip bg-snow">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Мобільність і пілатес" class="w-full h-full object-cover sm:absolute sm:inset-0">
+        </div>
+        <div class="sm:col-span-7 p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <h3 class="font-display text-xl font-bold">Mobility &amp; Athletic Core</h3>
+            <p class="mt-3 text-sm text-snow/75 leading-relaxed">
+              Відновлення постави, здоров'я суглобів і глибокий кор. Найкраще доповнення до важких силових тренувань або сидячої роботи.
+            </p>
+          </div>
+          <button type="button" data-open-modal="Mobility & Core" data-modal-type="group" class="mt-4 self-start inline-flex items-center gap-2 text-sm font-semibold text-gold hover:underline min-h-[44px]">
+            <span>Записатися в групу</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/>
+            </svg>
+          </button>
+        </div>
+      </article>
+
+      <!-- Split Card 4 (Page 2) -->
+      <article class="program-slide hidden rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
+        <div class="sm:col-span-5 relative h-52 sm:h-full overflow-hidden diagonal-clip bg-snow">
+          <img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Персональне ведення" class="w-full h-full object-cover sm:absolute sm:inset-0">
+        </div>
+        <div class="sm:col-span-7 p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <h3 class="font-display text-xl font-bold">Personal 1-on-1 Coaching</h3>
+            <p class="mt-3 text-sm text-snow/75 leading-relaxed">
+              Індивідуальна програма під вашу мету: рекомпозиція тіла, підготовка до забігу або реабілітація після травм із контролем техніки.
+            </p>
+          </div>
+          <button type="button" data-open-modal="Персональний коучинг" data-modal-type="coach" class="mt-4 self-start inline-flex items-center gap-2 text-sm font-semibold text-gold hover:underline min-h-[44px]">
+            <span>Обрати тренера</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/>
+            </svg>
+          </button>
+        </div>
+      </article>
+
+      <!-- Split Card 5 (Page 3) -->
+      <article class="program-slide hidden rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
+        <div class="sm:col-span-5 relative h-52 sm:h-full overflow-hidden diagonal-clip bg-snow">
+          <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Важка атлетика" class="w-full h-full object-cover sm:absolute sm:inset-0">
+        </div>
+        <div class="sm:col-span-7 p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <h3 class="font-display text-xl font-bold">Olympic Weightlifting</h3>
+            <p class="mt-3 text-sm text-snow/75 leading-relaxed">
+              Постановка техніки ривка та поштовху на професійних помостах Eleiko. Розвиток вибухової потужності, координації та сили спини.
+            </p>
+          </div>
+          <button type="button" data-open-modal="Olympic Weightlifting" data-modal-type="group" class="mt-4 self-start inline-flex items-center gap-2 text-sm font-semibold text-gold hover:underline min-h-[44px]">
+            <span>Записатися в групу</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/>
+            </svg>
+          </button>
+        </div>
+      </article>
+
+      <!-- Split Card 6 (Page 3) -->
+      <article class="program-slide hidden rounded-2xl overflow-hidden bg-charcoal border border-white/10 grid grid-cols-1 sm:grid-cols-12 min-h-[310px] sm:h-[325px]">
+        <div class="sm:col-span-5 relative h-52 sm:h-full overflow-hidden diagonal-clip bg-snow">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Стретчинг та відновлення" class="w-full h-full object-cover sm:absolute sm:inset-0">
+        </div>
+        <div class="sm:col-span-7 p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <h3 class="font-display text-xl font-bold">Recovery Stretch &amp; Flow</h3>
+            <p class="mt-3 text-sm text-snow/75 leading-relaxed">
+              Глибоке розтягування м'язів, міофасціальний реліз і дихальні практики для зняття затисків після інтенсивних тренувань.
+            </p>
+          </div>
+          <button type="button" data-open-modal="Recovery Stretch & Flow" data-modal-type="group" class="mt-4 self-start inline-flex items-center gap-2 text-sm font-semibold text-gold hover:underline min-h-[44px]">
+            <span>Записатися в групу</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/>
+            </svg>
+          </button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- SECTION 4.5: MEMBER REVIEWS (Comment on left, Gym Photo on right, Rounded Cards) -->
+  <section id="reviews" class="bg-snow text-obsidian py-16 sm:py-24 overflow-hidden">
+    <div class="px-4 sm:px-8 lg:px-12 max-w-7xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="font-display text-2xl sm:text-4xl lg:text-5xl font-bold text-festive tracking-tight">
+          Сильні люди. Живі емоції.
+        </h2>
+        <p class="mt-3 text-sm sm:text-base text-black/65">
+          Не вірте нам на слово — ось як наші резиденти проводять час у залі.
+        </p>
+      </div>
+
+      <!-- Swipeable Reviews Grid -->
+      <div id="reviews-track" class="mt-10 sm:mt-14 grid grid-cols-1 lg:grid-cols-2 gap-6 touch-pan-y select-none">
+        <!-- Review 1 (Page 1) -->
+        <article class="review-slide rounded-3xl overflow-hidden bg-white border border-black/10 shadow-lg grid grid-cols-1 sm:grid-cols-12 min-h-[280px] sm:h-[290px]">
+          <div class="sm:col-span-6 p-6 sm:p-8 flex flex-col justify-between">
+            <p class="text-sm sm:text-base text-black/80 leading-relaxed">
+              «Отримала найкращу форму саме тут. Жодних черг до тренажерів навіть увечері, а після функціонального тренування одразу йду в сауну.»
+            </p>
+            <div class="mt-6">
+              <p class="font-display text-sm sm:text-base font-bold text-obsidian">Аліна Коваленко</p>
+              <p class="text-xs text-black/50 mt-0.5">Резидентка KINETIC · 8 місяців</p>
+            </div>
+          </div>
+          <div class="sm:col-span-6 relative h-56 sm:h-auto diagonal-clip-right bg-charcoal">
+            <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Аліна на тренуванні у фітнес-залі" class="w-full h-full object-cover">
+          </div>
+        </article>
+
+        <!-- Review 2 (Page 1) -->
+        <article class="review-slide rounded-3xl overflow-hidden bg-white border border-black/10 shadow-lg grid grid-cols-1 sm:grid-cols-12 min-h-[280px] sm:h-[290px]">
+          <div class="sm:col-span-6 p-6 sm:p-8 flex flex-col justify-between">
+            <p class="text-sm sm:text-base text-black/80 leading-relaxed">
+              «Крута атмосфера та музика, яка реально заряджає. Взяв річний PRO зі знижкою і ходжу на вечірній бокс тричі на тиждень.»
+            </p>
+            <div class="mt-6">
+              <p class="font-display text-sm sm:text-base font-bold text-obsidian">Максим Савченко</p>
+              <p class="text-xs text-black/50 mt-0.5">Резидент KINETIC · 1 рік</p>
+            </div>
+          </div>
+          <div class="sm:col-span-6 relative h-56 sm:h-auto diagonal-clip-right bg-charcoal">
+            <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Максим тренується в залі KINETIC" class="w-full h-full object-cover">
+          </div>
+        </article>
+
+        <!-- Review 3 (Page 2) -->
+        <article class="review-slide hidden rounded-3xl overflow-hidden bg-white border border-black/10 shadow-lg grid grid-cols-1 sm:grid-cols-12 min-h-[280px] sm:h-[290px]">
+          <div class="sm:col-span-6 p-6 sm:p-8 flex flex-col justify-between">
+            <p class="text-sm sm:text-base text-black/80 leading-relaxed">
+              «Прийшла на пробне за компанію з подругою і залишилась. Дуже чисті роздягальні, зручний вхід зі смартфона та уважні тренери.»
+            </p>
+            <div class="mt-6">
+              <p class="font-display text-sm sm:text-base font-bold text-obsidian">Олена Мельник</p>
+              <p class="text-xs text-black/50 mt-0.5">Резидентка KINETIC · 5 місяців</p>
+            </div>
+          </div>
+          <div class="sm:col-span-6 relative h-56 sm:h-auto diagonal-clip-right bg-charcoal">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Олена на груповому тренуванні" class="w-full h-full object-cover">
+          </div>
+        </article>
+
+        <!-- Review 4 (Page 2) -->
+        <article class="review-slide hidden rounded-3xl overflow-hidden bg-white border border-black/10 shadow-lg grid grid-cols-1 sm:grid-cols-12 min-h-[280px] sm:h-[290px]">
+          <div class="sm:col-span-6 p-6 sm:p-8 flex flex-col justify-between">
+            <p class="text-sm sm:text-base text-black/80 leading-relaxed">
+              «Помости Eleiko — це окремий кайф. Тренуюсь перед роботою о 7 ранку, завжди свіже повітря і смачний протеїновий шейк на барі.»
+            </p>
+            <div class="mt-6">
+              <p class="font-display text-sm sm:text-base font-bold text-obsidian">Дмитро Лисенко</p>
+              <p class="text-xs text-black/50 mt-0.5">Резидент KINETIC · 1.5 року</p>
+            </div>
+          </div>
+          <div class="sm:col-span-6 relative h-56 sm:h-auto diagonal-clip-right bg-charcoal">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Дмитро в силовій зоні" class="w-full h-full object-cover">
+          </div>
+        </article>
+      </div>
+
+      <!-- Review Slider Arrows (Symmetrical, highlight only on hover/active) -->
+      <div class="mt-8 flex items-center justify-center gap-3">
+        <button type="button" id="review-prev" aria-label="Попередні відгуки" class="w-11 h-11 rounded-full border border-black/20 text-obsidian flex items-center justify-center hover:bg-festive hover:border-festive hover:text-white transition-colors duration-200 ease-out">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+          </svg>
+        </button>
+        <button type="button" id="review-next" aria-label="Наступні відгуки" class="w-11 h-11 rounded-full border border-black/20 text-obsidian flex items-center justify-center hover:bg-festive hover:border-festive hover:text-white transition-colors duration-200 ease-out">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: LARGE IMAGE + INTERACTIVE ZONE INFO (ЗАЛ / SPA) -->
+  <section id="steps" class="py-12 sm:py-20 px-4 sm:px-8 lg:px-12 max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+      <!-- Left Vertical Image with Зал / SPA Switcher + Info Overlay -->
+      <div class="lg:col-span-5 relative rounded-2xl overflow-hidden bg-charcoal aspect-[4/5] border border-white/10">
+        <img id="step-preview-img" src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&w=900&q=80" loading="lazy" alt="Інтер'єр фітнес-клубу KINETIC" class="w-full h-full object-cover transition-opacity duration-200 ease-out">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent pointer-events-none"></div>
+
+        <!-- Top Switcher -->
+        <div class="absolute top-4 left-4 bg-obsidian/90 backdrop-blur-sm border border-white/15 rounded-xl p-1 flex items-center gap-1 shadow-lg">
+          <button type="button" class="step-view-btn px-4 py-2 min-h-[40px] rounded-lg text-xs font-semibold bg-festive text-white transition-colors duration-200 ease-out" data-zone="gym" data-img="https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&w=900&q=80">Зал</button>
+          <button type="button" class="step-view-btn px-4 py-2 min-h-[40px] rounded-lg text-xs font-semibold text-snow/80 hover:text-snow transition-colors duration-200 ease-out" data-zone="spa" data-img="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=80">SPA-зона</button>
+        </div>
+
+        <!-- Bottom Zone Caption -->
+        <div class="absolute bottom-4 left-4 right-4 text-snow">
+          <p id="step-preview-title" class="font-display text-base sm:text-lg font-bold">Силові та кардіо-зони</p>
+          <p id="step-preview-desc" class="mt-1 text-xs sm:text-sm text-snow/80 leading-relaxed">
+            2 400 м² простору з обладнанням Eleiko й Technogym без черг навіть у вечірні години.
+          </p>
+        </div>
+      </div>
+
+      <!-- Right: Dynamic Heading + 3 Stacked Accordion Rows -->
+      <div class="lg:col-span-7">
+        <h2 id="steps-heading" class="font-display text-2xl sm:text-4xl font-bold leading-tight">
+          Як проходить ваш перший візит у KINETIC
+        </h2>
+        <p id="steps-subheading" class="mt-3 text-sm sm:text-base text-snow/70">
+          Жодного нав'язування — спершу спробуйте атмосферу, обладнання та зону відновлення.
+        </p>
+
+        <!-- GYM ACCORDION -->
+        <div id="zone-content-gym" class="mt-8 divide-y divide-white/15 border-y border-white/15">
+          <div class="py-5">
+            <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 text-left min-h-[44px]" aria-expanded="true">
+              <span class="font-display text-base sm:text-lg font-semibold">Знайомство та діагностика InBody</span>
+              <svg class="w-5 h-5 shrink-0 text-gold transition-transform duration-200 ease-out rotate-45" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
+              </svg>
+            </button>
+            <div class="faq-body mt-3 text-sm sm:text-base text-snow/75 leading-relaxed">
+              Ви отримуєте рушник, доступ у роздягальню з преміум-косметикою та проходите 5-хвилинне сканування складу тіла (м'язи, вода, жирова маса).
+            </div>
+          </div>
+
+          <div class="py-5">
+            <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 text-left min-h-[44px]" aria-expanded="false">
+              <span class="font-display text-base sm:text-lg font-semibold">Тестове тренування з наставником</span>
+              <svg class="w-5 h-5 shrink-0 text-snow/70 transition-transform duration-200 ease-out" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
+              </svg>
+            </button>
+            <div class="faq-body hidden mt-3 text-sm sm:text-base text-snow/75 leading-relaxed">
+              50 хвилин адаптованого навантаження: тренер підбирає ваги, перевіряє техніку та складає дорожню карту тренувань на найближчий місяць.
+            </div>
+          </div>
+
+          <div class="py-5">
+            <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 text-left min-h-[44px]" aria-expanded="false">
+              <span class="font-display text-base sm:text-lg font-semibold">Сауна, протеїн-бар та новорічний бонус</span>
+              <svg class="w-5 h-5 shrink-0 text-snow/70 transition-transform duration-200 ease-out" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
+              </svg>
+            </button>
+            <div class="faq-body hidden mt-3 text-sm sm:text-base text-snow/75 leading-relaxed">
+              Після тренування ви відновлюєтеся у SPA-зоні. Якщо формат вам підходить — активуєте абонемент зі святковою знижкою -25%.
+            </div>
+          </div>
+        </div>
+
+        <!-- SPA ACCORDION (Shown when SPA-зона is selected) -->
+        <div id="zone-content-spa" class="hidden mt-8 divide-y divide-white/15 border-y border-white/15">
+          <div class="py-5">
+            <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 text-left min-h-[44px]" aria-expanded="true">
+              <span class="font-display text-base sm:text-lg font-semibold">Фінська сауна та римський хамам</span>
+              <svg class="w-5 h-5 shrink-0 text-gold transition-transform duration-200 ease-out rotate-45" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
+              </svg>
+            </button>
+            <div class="faq-body mt-3 text-sm sm:text-base text-snow/75 leading-relaxed">
+              Суха фінська парна (85–95°C) та м'який паровий хамам допомагають розслабити м'язи, прискорити відновлення та зняти стрес після робочого дня.
+            </div>
+          </div>
+
+          <div class="py-5">
+            <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 text-left min-h-[44px]" aria-expanded="false">
+              <span class="font-display text-base sm:text-lg font-semibold">Контрастний кріо-душ і купіль</span>
+              <svg class="w-5 h-5 shrink-0 text-snow/70 transition-transform duration-200 ease-out" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
+              </svg>
+            </button>
+            <div class="faq-body hidden mt-3 text-sm sm:text-base text-snow/75 leading-relaxed">
+              Холодна купіль (+8°C) та душ вражень тонізують судини, зменшують крепатуру після інтенсивних сетів і дають потужний заряд енергії.
+            </div>
+          </div>
+
+          <div class="py-5">
+            <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 text-left min-h-[44px]" aria-expanded="false">
+              <span class="font-display text-base sm:text-lg font-semibold">Спортивний масаж та релакс-бар</span>
+              <svg class="w-5 h-5 shrink-0 text-snow/70 transition-transform duration-200 ease-out" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
+              </svg>
+            </button>
+            <div class="faq-body hidden mt-3 text-sm sm:text-base text-snow/75 leading-relaxed">
+              Окремі масажні кабінети, теплі лежаки та трав'яний чай. Відвідування сауни й хамаму вже включено в абонементи PRO UNLIMITED, COACH+ та WEEKEND.
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6">
+          <button type="button" data-open-modal="Тест-драйв: Зал + SPA" class="inline-flex items-center gap-2 px-5 py-3 min-h-[44px] rounded-xl bg-charcoal border border-white/20 text-sm font-semibold text-snow hover:border-gold hover:text-gold transition-colors duration-200 ease-out">
+            <span>Спробувати Зал + SPA на пробному візиті</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: STANDOUT FESTIVE FOOTER WITH MASSIVE 3-WORD BRANDMARK -->
+  <footer id="contacts" class="p-2 sm:p-4 lg:p-6 pt-8">
+    <div class="bg-festive text-white rounded-2xl sm:rounded-3xl p-6 sm:p-10 lg:p-12 max-w-7xl mx-auto shadow-2xl overflow-hidden">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-white/20">
+        <!-- Brand & Socials -->
+        <div class="md:col-span-5 flex flex-col justify-between gap-6">
+          <div>
+            <div class="inline-flex items-center px-4 py-2 bg-obsidian text-snow rounded-xl font-display font-extrabold text-sm tracking-wider">
+              <span>KINETIC</span>
+            </div>
+            <p class="mt-4 font-display text-sm sm:text-base font-bold tracking-wide uppercase">
+              СИЛА. ТЕМП. РЕЗУЛЬТАТ.
+            </p>
+            <p class="mt-2 text-sm text-white/85 max-w-xs leading-relaxed">
+              м. Київ, вул. Велика Васильківська, 72<br>
+              Пн–Нд: 06:00 — 23:00 · +38 (067) 450-12-90
+            </p>
+          </div>
+          <div class="flex items-center gap-3">
+            <a href="#contacts" aria-label="Instagram" class="w-11 h-11 rounded-full border border-white/30 text-white flex items-center justify-center hover:bg-white hover:text-festive transition-colors duration-200 ease-out">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1"/>
+              </svg>
+            </a>
+            <a href="#contacts" aria-label="Telegram" class="w-11 h-11 rounded-full border border-white/30 text-white flex items-center justify-center hover:bg-white hover:text-festive transition-colors duration-200 ease-out">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 5L2 12.5l7 1.5M21 5l-2.5 15L9 14m12-9L9 14m0 0v5l3.5-3"/>
+              </svg>
+            </a>
+            <a href="#contacts" aria-label="YouTube" class="w-11 h-11 rounded-full border border-white/30 text-white flex items-center justify-center hover:bg-white hover:text-festive transition-colors duration-200 ease-out">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="5" width="20" height="14" rx="4"/>
+                <path fill="currentColor" d="M10 9l5 3-5 3V9z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Vertical Links -->
+        <div class="md:col-span-3 flex flex-col gap-3 text-sm font-medium">
+          <a href="#club" class="hover:text-gold py-1 transition-colors">Про простір</a>
+          <a href="#memberships" class="hover:text-gold py-1 transition-colors">Абонементи -25%</a>
+          <a href="#programs" class="hover:text-gold py-1 transition-colors">Напрямки тренувань</a>
+          <a href="#reviews" class="hover:text-gold py-1 transition-colors">Відгуки резидентів</a>
+        </div>
+
+        <!-- Right Visual Preview: KINETIC Club Access Card + New Year Garland + Illustrated Santa Beard -->
+        <div class="md:col-span-4 relative pb-16 md:pb-20">
+          <button type="button" data-open-modal="Оформлення картки входу KINETIC" aria-label="Оформити картку входу в зал KINETIC" class="w-full text-left rounded-2xl overflow-hidden bg-gradient-to-br from-[#1C2029] via-[#111317] to-[#0B0D10] text-snow h-48 relative z-10 group border border-gold/35 shadow-xl p-5 pb-20 md:pb-24 flex flex-col justify-between">
+            <!-- Subtle Festive Snowflakes & Card Pattern -->
+            <svg class="pointer-events-none absolute inset-0 w-full h-full opacity-20" viewBox="0 0 360 180" fill="none" aria-hidden="true">
+              <circle cx="310" cy="40" r="70" stroke="#F5C451" stroke-width="1" stroke-dasharray="4 6"/>
+              <circle cx="310" cy="40" r="95" stroke="#DC2626" stroke-width="1" stroke-opacity="0.6"/>
+              <g stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round">
+                <path d="M272 68v10M267 73h10M268.5 69.5l7 7M275.5 69.5l-7 7"/>
+                <path d="M326 96v8M322 100h8"/>
+              </g>
+            </svg>
+
+            <!-- New Year Garland Lights along top of Card -->
+            <svg viewBox="0 0 360 28" class="pointer-events-none absolute top-0 left-0 w-full h-7" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0 4 Q45 20 90 6 T180 6 T270 6 T360 4" fill="none" stroke="#334155" stroke-width="1.5"/>
+              <circle class="garland-bulb-a" cx="28" cy="11" r="3" fill="#F5C451"/>
+              <circle class="garland-bulb-b" cx="62" cy="11" r="3" fill="#DC2626"/>
+              <circle class="garland-bulb-a" cx="112" cy="11" r="3" fill="#22C55E"/>
+              <circle class="garland-bulb-b" cx="152" cy="10" r="3" fill="#F5C451"/>
+              <circle class="garland-bulb-a" cx="202" cy="11" r="3" fill="#DC2626"/>
+              <circle class="garland-bulb-b" cx="242" cy="10" r="3" fill="#F5C451"/>
+              <circle class="garland-bulb-a" cx="295" cy="11" r="3" fill="#22C55E"/>
+              <circle class="garland-bulb-b" cx="334" cy="10" r="3" fill="#DC2626"/>
+            </svg>
+
+            <!-- Top Row: NFC Chip + KINETIC ACCESS -->
+            <div class="relative z-10 flex items-center justify-between pt-2">
+              <div class="flex items-center gap-2.5">
+                <!-- Gold Smart Chip SVG -->
+                <svg class="w-8 h-6 text-gold" viewBox="0 0 36 26" fill="none" aria-hidden="true">
+                  <rect x="1" y="1" width="34" height="24" rx="4" fill="#F5C451" fill-opacity="0.18" stroke="#F5C451" stroke-width="1.5"/>
+                  <path d="M12 1v24M24 1v24M1 13h11M24 13h11" stroke="#F5C451" stroke-width="1.2"/>
+                </svg>
+                <span class="font-display text-xs font-bold tracking-wider text-gold">KINETIC PASS</span>
+              </div>
+              <!-- NFC Contactless Waves -->
+              <svg class="w-5 h-5 text-snow/75" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M8.5 14.5A3.5 3.5 0 0 1 8.5 9.5"/>
+                <path d="M12 17a7 7 0 0 1 0-10"/>
+                <path d="M15.5 19.5a10.5 10.5 0 0 1 0-15"/>
+              </svg>
+            </div>
+
+            <!-- Bottom Row Above Beard: Card Info + Action -->
+            <div class="relative z-10 flex items-end justify-between gap-3">
+              <div>
+                <p class="font-mono text-[11px] tracking-widest text-snow/60">KNT • 2027 • ACCESS</p>
+                <p class="font-display text-xs sm:text-sm font-bold text-white mt-0.5">Картка входу в зал</p>
+              </div>
+              <span class="text-xs font-semibold text-gold whitespace-nowrap group-hover:translate-x-0.5 transition-transform duration-200 ease-out">Отримати →</span>
+            </div>
+          </button>
+
+          <!-- Illustrated Santa Beard PNG overlapping bottom edge of card -->
+          <img src="santa-beard.png" alt="" aria-hidden="true" class="pointer-events-none select-none absolute -bottom-3 md:-bottom-10 -left-3 w-[calc(100%+24px)] max-w-none h-auto z-20 drop-shadow-[0_6px_12px_rgba(0,0,0,0.35)]">
+        </div>
+      </div>
+
+      <!-- Bottom Meta -->
+      <div class="pt-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-white/75">
+        <span>© 2026 KINETIC FITNESS CLUB. Всі права захищено.</span>
+        <a href="#contacts" class="hover:text-white">Публічна оферта та правила клубу</a>
+      </div>
+
+      <!-- Massive 3-Word Brandmark (matching Reference 3, scales proportionally to container) -->
+      <div class="mt-6 sm:mt-8 select-none">
+        <svg viewBox="0 0 1200 115" class="w-full h-auto block" role="img" aria-label="KINETIC FITNESS CLUB">
+          <text x="600" y="96" text-anchor="middle" fill="#FFFFFF" font-family="Unbounded, sans-serif" font-weight="800" font-size="78" letter-spacing="-1">KINETIC FITNESS CLUB</text>
+        </svg>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE SLIDE-OUT MENU -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 hidden">
+    <div id="mobile-backdrop" class="absolute inset-0 bg-black/70 backdrop-blur-sm opacity-0 transition-opacity duration-200 ease-out"></div>
+    <aside id="mobile-panel" class="relative w-72 max-w-[85vw] h-full bg-obsidian text-snow p-6 flex flex-col justify-between -translate-x-full transition-transform duration-200 ease-out border-r border-white/10">
+      <div>
+        <div class="flex items-center justify-between mb-8">
+          <span class="font-display font-bold text-base tracking-wider text-gold">KINETIC</span>
+          <button id="mobile-menu-close" type="button" aria-label="Закрити меню" class="w-11 h-11 -mr-2 flex items-center justify-center rounded-lg hover:bg-white/10">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+        <nav class="flex flex-col gap-2 text-base font-medium">
+          <a href="#programs" class="mobile-link py-3 px-3 rounded-xl hover:bg-white/5">Напрямки</a>
+          <a href="#memberships" class="mobile-link py-3 px-3 rounded-xl hover:bg-white/5">Абонементи -25%</a>
+          <a href="#club" class="mobile-link py-3 px-3 rounded-xl hover:bg-white/5">Про клуб</a>
+          <a href="#steps" class="mobile-link py-3 px-3 rounded-xl hover:bg-white/5">Перший візит</a>
+          <a href="#contacts" class="mobile-link py-3 px-3 rounded-xl hover:bg-white/5">Контакти</a>
+        </nav>
+      </div>
+      <button type="button" data-open-modal="Новорічна знижка -25%" class="mobile-link w-full py-3.5 min-h-[44px] bg-festive text-white font-semibold rounded-xl text-sm">
+        Забрати знижку -25%
+      </button>
+    </aside>
+  </div>
+
+  <!-- TRIAL BOOKING MODAL -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div id="modal-backdrop" class="absolute inset-0 bg-black/75 backdrop-blur-sm opacity-0 transition-opacity duration-200 ease-out"></div>
+    <div id="modal-card" class="relative w-full max-w-md bg-snow text-obsidian rounded-2xl p-6 sm:p-8 shadow-2xl scale-95 opacity-0 transition-all duration-200 ease-out">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="modal-eyebrow" class="text-xs font-mono uppercase tracking-wider text-festive font-semibold">Новорічна пропозиція</span>
+          <h3 id="modal-title" class="font-display text-xl font-bold mt-1">Запис у KINETIC</h3>
+        </div>
+        <button id="modal-close" type="button" aria-label="Закрити вікно" class="w-11 h-11 -mr-2 -mt-2 flex items-center justify-center rounded-xl hover:bg-black/5">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <form id="booking-form" class="mt-5 space-y-4">
+        <input type="hidden" id="booking-subject" name="subject" value="Пробний візит">
+        <input type="hidden" id="booking-extra" name="extra" value="">
+
+        <!-- Dynamic Contextual Selector (Schedule / Coach / Start Date / Goal) -->
+        <div id="modal-dynamic-area" class="space-y-2"></div>
+
+        <div>
+          <label for="user-name" class="block text-xs font-semibold uppercase tracking-wider text-black/70 mb-1.5">Ваше ім'я</label>
+          <input id="user-name" type="text" required placeholder="Олександр" class="w-full px-4 py-3 min-h-[44px] rounded-xl bg-white border border-black/15 text-sm focus:outline-none focus:border-obsidian">
+        </div>
+        <div>
+          <label for="user-phone" class="block text-xs font-semibold uppercase tracking-wider text-black/70 mb-1.5">Телефон або Telegram</label>
+          <input id="user-phone" type="tel" required placeholder="+380 67 000 00 00" class="w-full px-4 py-3 min-h-[44px] rounded-xl bg-white border border-black/15 text-sm focus:outline-none focus:border-obsidian">
+        </div>
+        <button id="modal-submit-btn" type="submit" class="w-full py-3.5 min-h-[44px] bg-festive text-white font-semibold text-sm rounded-xl hover:bg-festiveHover transition-colors duration-200 ease-out">
+          Підтвердити запис
+        </button>
+        <p class="text-xs text-black/55 text-center">Адміністратор зв'яжеться протягом 15 хвилин у робочий час.</p>
+      </form>
+
+      <!-- Optimistic Success State -->
+      <div id="booking-success" class="hidden mt-6 p-5 rounded-xl bg-obsidian text-snow text-center space-y-3">
+        <div class="w-11 h-11 mx-auto rounded-xl bg-festive text-white flex items-center justify-center">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+          </svg>
+        </div>
+        <h4 class="font-display text-lg font-bold">Заявку прийнято</h4>
+        <p id="booking-summary" class="text-sm text-snow/80"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js?v=8"></script>
+</body>
+</html>

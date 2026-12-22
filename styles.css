@@ -1,0 +1,242 @@
+/* Diagonal image clip for split program cards on tablet/desktop */
+@media (min-width: 640px) {
+  .diagonal-clip {
+    clip-path: polygon(0 0, 100% 0, 84% 100%, 0% 100%);
+  }
+
+  .diagonal-clip-right {
+    clip-path: polygon(16% 0, 100% 0, 100% 100%, 0% 100%);
+  }
+}
+
+/* Hanging liquid-drop logo notch fillets */
+.logo-notch {
+  position: relative;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.logo-notch::before,
+.logo-notch::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 22px;
+  height: 20px;
+  pointer-events: none;
+}
+
+.logo-notch::before {
+  left: -20px;
+  background: radial-gradient(circle at 0 100%, transparent 19.5px, #DC2626 20px);
+}
+
+.logo-notch::after {
+  right: -20px;
+  background: radial-gradient(circle at 100% 100%, transparent 19.5px, #DC2626 20px);
+}
+
+/* Scroll-reveal animations (spring ease-out) */
+.reveal {
+  opacity: 0;
+  transform: translateY(14px) scale(0.97);
+  transition: opacity 460ms cubic-bezier(0, 0, 0.2, 1), transform 520ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* In-place spring pop for Hero block */
+@keyframes heroSpring {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.014);
+  }
+  80% {
+    transform: scale(0.995);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-hero-spring {
+  animation: heroSpring 680ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+/* Continuous elastic spring-bob for -25% ribbon hanging from top edge */
+@keyframes ribbonSpring {
+  0%, 100% {
+    transform: translateY(0) scaleY(1);
+  }
+  20% {
+    transform: translateY(4px) scaleY(1.05);
+  }
+  40% {
+    transform: translateY(-2px) scaleY(0.98);
+  }
+  60% {
+    transform: translateY(1px) scaleY(1.02);
+  }
+  75% {
+    transform: translateY(0) scaleY(1);
+  }
+}
+
+.animate-ribbon-spring {
+  transform-origin: top center;
+  animation: ribbonSpring 3.2s cubic-bezier(0.34, 1.56, 0.64, 1) infinite;
+}
+
+/* Slide/tab switch entrance */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-in {
+  animation: fadeSlideIn 220ms cubic-bezier(0, 0, 0.2, 1) both;
+}
+
+/* Subtle idle float for WINTER PASS card */
+@keyframes floatCard {
+  0%, 100% {
+    transform: translateY(0) rotate(-6deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(-4.5deg);
+  }
+}
+
+.animate-float-pass {
+  animation: floatCard 4.5s ease-in-out infinite;
+}
+
+.animate-float-pass:hover {
+  animation-play-state: paused;
+  transform: rotate(0deg) translateY(-4px);
+}
+
+/* Subtle festive garland bulb twinkle */
+@keyframes twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+.garland-bulb-a {
+  animation: twinkle 1.8s ease-in-out infinite;
+}
+
+.garland-bulb-b {
+  animation: twinkle 2.3s ease-in-out 0.7s infinite;
+}
+
+/* Tactile button press */
+button,
+a[href^="#"] {
+  transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Card hover lift */
+.plan-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Creative 3D Spotlight + Sibling-Dim Animation for the 3 Hero Zone Cards */
+#hero-zones {
+  perspective: 1100px;
+}
+
+.zone-card {
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 280ms cubic-bezier(0, 0, 0.2, 1), opacity 280ms cubic-bezier(0, 0, 0.2, 1), filter 280ms cubic-bezier(0, 0, 0.2, 1), box-shadow 280ms cubic-bezier(0, 0, 0.2, 1);
+  will-change: transform, opacity;
+}
+
+.zone-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(280px circle at var(--mx, 50%) var(--my, 50%), rgba(245, 196, 81, 0.26), transparent 70%);
+  transition: opacity 250ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.zone-card:hover::after {
+  opacity: 1;
+}
+
+@media (min-width: 768px) {
+  #hero-zones:hover .zone-card:not(:hover) {
+    opacity: 0.68;
+    filter: saturate(0.65);
+    transform: scale(0.965);
+  }
+
+  .zone-card:hover {
+    z-index: 10;
+    box-shadow: 0 22px 44px -12px rgba(0, 0, 0, 0.55);
+  }
+}
+
+.zone-card .zone-badge {
+  transition: background-color 220ms cubic-bezier(0, 0, 0.2, 1), color 220ms cubic-bezier(0, 0, 0.2, 1), transform 260ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.zone-card:hover .zone-badge {
+  background-color: #DC2626;
+  color: #FFFFFF;
+  transform: translateY(-2px) scale(1.04);
+}
+
+.zone-card .zone-copy {
+  transition: transform 280ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.zone-card:hover .zone-copy {
+  transform: translateY(-4px);
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .animate-hero-spring,
+  .animate-ribbon-spring,
+  .animate-slide-in,
+  .animate-float-pass,
+  .garland-bulb-a,
+  .garland-bulb-b {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Smooth focus rings for keyboard navigation */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid #F5C451;
+  outline-offset: 2px;
+}
